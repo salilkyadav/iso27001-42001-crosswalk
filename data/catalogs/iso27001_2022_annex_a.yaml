@@ -264,7 +264,7 @@ controls:
     text_origin: original_paraphrase
   - id: A.6.6
     domain: People
-    topic: Non-disclosure agreements
+    topic: Confidentiality undertakings register
     summary: Identify, document, and periodically review confidentiality agreements
       protecting sensitive information.
     text_origin: original_paraphrase
@@ -426,7 +426,7 @@ controls:
     text_origin: original_paraphrase
   - id: A.8.11
     domain: Technological
-    topic: Data masking and obfuscation
+    topic: Sensitive-field obfuscation techniques
     summary: Apply anonymization, pseudonymization, or masking to reduce exposure of
       sensitive fields.
     text_origin: original_paraphrase
@@ -516,7 +516,7 @@ controls:
     text_origin: original_paraphrase
   - id: A.8.26
     domain: Technological
-    topic: Application security requirements
+    topic: Up-front security needs for software
     summary: Specify security requirements up front when building or procuring
       software applications.
     text_origin: original_paraphrase

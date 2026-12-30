@@ -32,7 +32,7 @@ def test_cli_stats(capsys):
     assert rc == 0
     out = capsys.readouterr().out
     assert "Total controls: 309" in out
-    assert "Total mappings: 459" in out
+    assert "Total mappings: 460" in out
 
 
 def test_cli_export_and_soa_to_files(tmp_path):

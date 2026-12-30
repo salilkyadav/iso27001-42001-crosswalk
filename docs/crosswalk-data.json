@@ -57,15 +57,15 @@
         "title": "ISO/IEC 42001:2023 Annex A to NIST AI RMF 1.0 Crosswalk",
         "source_framework": "iso42001_2023",
         "target_framework": "nist_ai_rmf_1_0",
-        "mapping_count": 83,
+        "mapping_count": 84,
         "source_covered": 38,
         "source_total": 38,
         "source_coverage_pct": 100.0,
-        "target_covered": 57,
+        "target_covered": 56,
         "target_total": 72,
-        "target_coverage_pct": 79.2,
+        "target_coverage_pct": 77.8,
         "provenance": {
-          "author_judgement": 83
+          "author_judgement": 84
         }
       },
       "iso42001_to_nist_csf2": {
@@ -85,10 +85,10 @@
       }
     },
     "total_controls": 309,
-    "total_mappings": 459,
+    "total_mappings": 460,
     "provenance_totals": {
       "nist_olir_official": 301,
-      "author_judgement": 158
+      "author_judgement": 159
     }
   },
   "catalogs": {
@@ -393,7 +393,7 @@
         "A.6.6": {
           "id": "A.6.6",
           "domain": "People",
-          "topic": "Non-disclosure agreements",
+          "topic": "Confidentiality undertakings register",
           "summary": "Identify, document, and periodically review confidentiality agreements protecting sensitive information.",
           "text_origin": "original_paraphrase"
         },
@@ -582,7 +582,7 @@
         "A.8.11": {
           "id": "A.8.11",
           "domain": "Technological",
-          "topic": "Data masking and obfuscation",
+          "topic": "Sensitive-field obfuscation techniques",
           "summary": "Apply anonymization, pseudonymization, or masking to reduce exposure of sensitive fields.",
           "text_origin": "original_paraphrase"
         },
@@ -687,7 +687,7 @@
         "A.8.26": {
           "id": "A.8.26",
           "domain": "Technological",
-          "topic": "Application security requirements",
+          "topic": "Up-front security needs for software",
           "summary": "Specify security requirements up front when building or procuring software applications.",
           "text_origin": "original_paraphrase"
         },
@@ -903,7 +903,7 @@
         "A.6.2.7": {
           "id": "A.6.2.7",
           "domain": "AI Life Cycle",
-          "topic": "User-facing technical documentation",
+          "topic": "Technical documentation for interested parties",
           "summary": "Provide clear technical documentation covering capabilities, limitations, assumptions, and operating conditions.",
           "text_origin": "original_paraphrase"
         },
@@ -945,7 +945,7 @@
         "A.7.6": {
           "id": "A.7.6",
           "domain": "Data for AI",
-          "topic": "Data preparation and feature engineering",
+          "topic": "Dataset cleaning, labeling, and preprocessing",
           "summary": "Document cleaning, labeling, splitting, and preprocessing steps applied to prepare data for modeling.",
           "text_origin": "original_paraphrase"
         },
@@ -973,8 +973,8 @@
         "A.8.5": {
           "id": "A.8.5",
           "domain": "Stakeholder Information",
-          "topic": "Mandatory regulatory disclosures",
-          "summary": "Identify and fulfill legal or statutory obligations to disclose AI system details to regulators or the public.",
+          "topic": "Documented duties to inform interested parties",
+          "summary": "Determine and document the organization's obligations to report information about AI systems to interested parties.",
           "text_origin": "original_paraphrase"
         },
         "A.9.2": {
@@ -987,15 +987,15 @@
         "A.9.3": {
           "id": "A.9.3",
           "domain": "Use of AI",
-          "topic": "Alignment with intended purpose",
-          "summary": "Verify that AI systems are used only within their documented intended scope and approved operating boundaries.",
+          "topic": "Documented goals for responsible AI use",
+          "summary": "Identify and document the organization's objectives for responsible use of AI systems, and put measures in place to achieve them.",
           "text_origin": "original_paraphrase"
         },
         "A.9.4": {
           "id": "A.9.4",
           "domain": "Use of AI",
-          "topic": "Human oversight and usage boundaries",
-          "summary": "Define human-in-the-loop oversight, operator competencies, and clear rules for intended AI operation.",
+          "topic": "Operation in line with documented intended use",
+          "summary": "Ensure AI systems are deployed and operated according to their intended uses and accompanying documentation, including any required human oversight.",
           "text_origin": "original_paraphrase"
         },
         "A.10.2": {
@@ -4225,7 +4225,7 @@
           "confidence": "high",
           "provenance": "nist_olir_official",
           "source_citation": "NIST CSF 2.0 Reference Tool \u2014 Official OLIR Informative References (https://www.nist.gov/cyberframework/informative-references)",
-          "rationale": "Listed as an official NIST CSF 2.0 OLIR informative reference linking A.6.6 (Non-disclosure agreements) to GV.RR-03.",
+          "rationale": "Listed as an official NIST CSF 2.0 OLIR informative reference linking A.6.6 (Confidentiality undertakings register) to GV.RR-03.",
           "shared_evidence": []
         },
         {
@@ -4235,7 +4235,7 @@
           "confidence": "high",
           "provenance": "nist_olir_official",
           "source_citation": "NIST CSF 2.0 Reference Tool \u2014 Official OLIR Informative References (https://www.nist.gov/cyberframework/informative-references)",
-          "rationale": "Listed as an official NIST CSF 2.0 OLIR informative reference linking A.6.6 (Non-disclosure agreements) to GV.RR-04.",
+          "rationale": "Listed as an official NIST CSF 2.0 OLIR informative reference linking A.6.6 (Confidentiality undertakings register) to GV.RR-04.",
           "shared_evidence": []
         },
         {
@@ -4795,7 +4795,7 @@
           "confidence": "high",
           "provenance": "nist_olir_official",
           "source_citation": "NIST CSF 2.0 Reference Tool \u2014 Official OLIR Informative References (https://www.nist.gov/cyberframework/informative-references)",
-          "rationale": "Listed as an official NIST CSF 2.0 OLIR informative reference linking A.8.11 (Data masking and obfuscation) to PR.DS-01.",
+          "rationale": "Listed as an official NIST CSF 2.0 OLIR informative reference linking A.8.11 (Sensitive-field obfuscation techniques) to PR.DS-01.",
           "shared_evidence": []
         },
         {
@@ -5175,7 +5175,7 @@
           "confidence": "high",
           "provenance": "nist_olir_official",
           "source_citation": "NIST CSF 2.0 Reference Tool \u2014 Official OLIR Informative References (https://www.nist.gov/cyberframework/informative-references)",
-          "rationale": "Listed as an official NIST CSF 2.0 OLIR informative reference linking A.8.26 (Application security requirements) to PR.DS-01.",
+          "rationale": "Listed as an official NIST CSF 2.0 OLIR informative reference linking A.8.26 (Up-front security needs for software) to PR.DS-01.",
           "shared_evidence": []
         },
         {
@@ -5185,7 +5185,7 @@
           "confidence": "high",
           "provenance": "nist_olir_official",
           "source_citation": "NIST CSF 2.0 Reference Tool \u2014 Official OLIR Informative References (https://www.nist.gov/cyberframework/informative-references)",
-          "rationale": "Listed as an official NIST CSF 2.0 OLIR informative reference linking A.8.26 (Application security requirements) to PR.DS-02.",
+          "rationale": "Listed as an official NIST CSF 2.0 OLIR informative reference linking A.8.26 (Up-front security needs for software) to PR.DS-02.",
           "shared_evidence": []
         },
         {
@@ -5195,7 +5195,7 @@
           "confidence": "high",
           "provenance": "nist_olir_official",
           "source_citation": "NIST CSF 2.0 Reference Tool \u2014 Official OLIR Informative References (https://www.nist.gov/cyberframework/informative-references)",
-          "rationale": "Listed as an official NIST CSF 2.0 OLIR informative reference linking A.8.26 (Application security requirements) to PR.DS-10.",
+          "rationale": "Listed as an official NIST CSF 2.0 OLIR informative reference linking A.8.26 (Up-front security needs for software) to PR.DS-10.",
           "shared_evidence": []
         },
         {
@@ -5205,7 +5205,7 @@
           "confidence": "high",
           "provenance": "nist_olir_official",
           "source_citation": "NIST CSF 2.0 Reference Tool \u2014 Official OLIR Informative References (https://www.nist.gov/cyberframework/informative-references)",
-          "rationale": "Listed as an official NIST CSF 2.0 OLIR informative reference linking A.8.26 (Application security requirements) to PR.PS-06.",
+          "rationale": "Listed as an official NIST CSF 2.0 OLIR informative reference linking A.8.26 (Up-front security needs for software) to PR.PS-06.",
           "shared_evidence": []
         },
         {
@@ -5305,7 +5305,7 @@
       "title": "ISO/IEC 42001:2023 Annex A to ISO/IEC 27001:2022 Annex A Crosswalk",
       "source_framework": "iso42001_2023",
       "target_framework": "iso27001_2022",
-      "provenance_summary": "Practitioner author-judgement crosswalk designed for integrated ISMS + AIMS programs. Controls unique to AI ethics, societal harm, statistical dataset quality, user transparency notices, intended-purpose bounds, and human-in-the-loop oversight (A.5.5, A.7.4, A.8.2, A.9.3, A.9.4) are intentionally left unmapped to ISO 27001:2022 Annex A to surface genuine governance gaps.",
+      "provenance_summary": "Practitioner author-judgement crosswalk designed for integrated ISMS + AIMS programs. Controls unique to AI ethics, societal harm, statistical dataset quality, user transparency notices, responsible-use objectives, and intended-use conformance (A.5.5, A.7.4, A.8.2, A.9.3, A.9.4) are intentionally left unmapped to ISO 27001:2022 Annex A to surface genuine governance gaps.",
       "mappings": [
         {
           "source_id": "A.2.2",
@@ -6786,62 +6786,74 @@
         },
         {
           "source_id": "A.9.3",
-          "target_id": "MAP 3.3",
+          "target_id": "GOVERN 1.2",
           "relationship": "intersects",
-          "confidence": "high",
+          "confidence": "medium",
           "provenance": "author_judgement",
           "source_citation": "Author judgement (Salil Kumar Yadav, salilkyadav)",
-          "rationale": "Enforcing alignment with intended purpose directly operationalizes the documented targeted application scope.",
+          "rationale": "Documenting objectives for responsible AI use puts trustworthy AI characteristics into the organization's procedures for operating AI systems.",
           "shared_evidence": [
-            "Approved use-case & scope boundary checklist"
+            "Documented responsible-use objectives"
           ]
         },
         {
           "source_id": "A.9.3",
-          "target_id": "MANAGE 1.1",
-          "relationship": "related",
+          "target_id": "GOVERN 3.2",
+          "relationship": "intersects",
           "confidence": "medium",
           "provenance": "author_judgement",
           "source_citation": "Author judgement (Salil Kumar Yadav, salilkyadav)",
-          "rationale": "Verifying intended use supports confirming the system achieves its stated objectives within risk bounds.",
+          "rationale": "Responsible-use objectives commonly include human oversight, which depends on defined roles for human-AI configurations.",
           "shared_evidence": [
-            "Periodic intended-use compliance check"
+            "Human oversight roles within responsible-use objectives"
           ]
         },
         {
-          "source_id": "A.9.4",
-          "target_id": "GOVERN 3.2",
-          "relationship": "equivalent",
-          "confidence": "high",
-          "provenance": "author_judgement",
-          "source_citation": "Author judgement (Salil Kumar Yadav, salilkyadav)",
-          "rationale": "Defining human oversight and operator roles directly matches policies differentiating roles for human-AI configurations.",
-          "shared_evidence": [
-            "Human-in-the-loop oversight policy"
-          ]
-        },
-        {
-          "source_id": "A.9.4",
+          "source_id": "A.9.3",
           "target_id": "MAP 3.5",
-          "relationship": "equivalent",
-          "confidence": "high",
+          "relationship": "intersects",
+          "confidence": "medium",
           "provenance": "author_judgement",
           "source_citation": "Author judgement (Salil Kumar Yadav, salilkyadav)",
-          "rationale": "Operationalizing human oversight boundaries directly aligns with defining, assessing, and documenting human oversight processes.",
+          "rationale": "Achieving responsible-use objectives includes deciding where human oversight processes are needed across the AI life cycle.",
           "shared_evidence": [
             "Human oversight procedures & review logs"
           ]
         },
         {
           "source_id": "A.9.4",
-          "target_id": "MAP 3.4",
+          "target_id": "MAP 3.3",
+          "relationship": "intersects",
+          "confidence": "high",
+          "provenance": "author_judgement",
+          "source_citation": "Author judgement (Salil Kumar Yadav, salilkyadav)",
+          "rationale": "Using an AI system according to its intended use depends on the documented targeted application scope.",
+          "shared_evidence": [
+            "Approved use-case & scope boundary checklist"
+          ]
+        },
+        {
+          "source_id": "A.9.4",
+          "target_id": "MANAGE 1.1",
+          "relationship": "related",
+          "confidence": "medium",
+          "provenance": "author_judgement",
+          "source_citation": "Author judgement (Salil Kumar Yadav, salilkyadav)",
+          "rationale": "Checking that an AI system achieves its intended purpose supports confirming that it is being used as intended.",
+          "shared_evidence": [
+            "Periodic intended-use compliance check"
+          ]
+        },
+        {
+          "source_id": "A.9.4",
+          "target_id": "MANAGE 2.4",
           "relationship": "intersects",
           "confidence": "medium",
           "provenance": "author_judgement",
           "source_citation": "Author judgement (Salil Kumar Yadav, salilkyadav)",
-          "rationale": "Ensuring operator proficiency supports safe human execution of AI usage boundaries.",
+          "rationale": "Keeping use within intended bounds relies on mechanisms to supersede or disengage AI systems whose outcomes are inconsistent with intended use.",
           "shared_evidence": [
-            "Operator proficiency & certification records"
+            "Disengagement & override procedure"
           ]
         },
         {
@@ -7251,14 +7263,14 @@
       {
         "id": "A.9.3",
         "domain": "Use of AI",
-        "topic": "Alignment with intended purpose",
-        "summary": "Verify that AI systems are used only within their documented intended scope and approved operating boundaries."
+        "topic": "Documented goals for responsible AI use",
+        "summary": "Identify and document the organization's objectives for responsible use of AI systems, and put measures in place to achieve them."
       },
       {
         "id": "A.9.4",
         "domain": "Use of AI",
-        "topic": "Human oversight and usage boundaries",
-        "summary": "Define human-in-the-loop oversight, operator competencies, and clear rules for intended AI operation."
+        "topic": "Operation in line with documented intended use",
+        "summary": "Ensure AI systems are deployed and operated according to their intended uses and accompanying documentation, including any required human oversight."
       }
     ],
     "iso27001_to_iso42001": [
@@ -7379,7 +7391,7 @@
       {
         "id": "A.6.6",
         "domain": "People",
-        "topic": "Non-disclosure agreements",
+        "topic": "Confidentiality undertakings register",
         "summary": "Identify, document, and periodically review confidentiality agreements protecting sensitive information."
       },
       {

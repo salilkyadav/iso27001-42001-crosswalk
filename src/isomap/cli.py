@@ -82,6 +82,15 @@ def main(argv: list[str] | None = None) -> int:
         print("OK: All catalogs and crosswalks passed schema and referential integrity validation.")
         return 0
 
+    try:
+        return _run(args)
+    except (KeyError, FileNotFoundError) as exc:
+        message = exc.args[0] if isinstance(exc, KeyError) and exc.args else str(exc)
+        print(f"Error: {message}", file=sys.stderr)
+        return 2
+
+
+def _run(args: argparse.Namespace) -> int:
     store = load_store(args.data_dir)
 
     if args.command == "lookup":

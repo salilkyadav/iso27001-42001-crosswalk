@@ -59,6 +59,6 @@ def test_compute_stats():
     store = load_store()
     stats = compute_stats(store)
     assert stats["total_controls"] == 93 + 38 + 106 + 72
-    assert stats["total_mappings"] == 459
+    assert stats["total_mappings"] == 460
     assert stats["provenance_totals"]["nist_olir_official"] == 301
-    assert stats["provenance_totals"]["author_judgement"] == 158
+    assert stats["provenance_totals"]["author_judgement"] == 159

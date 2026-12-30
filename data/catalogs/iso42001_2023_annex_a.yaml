@@ -138,7 +138,7 @@ controls:
     text_origin: original_paraphrase
   - id: A.6.2.7
     domain: AI Life Cycle
-    topic: User-facing technical documentation
+    topic: Technical documentation for interested parties
     summary: Provide clear technical documentation covering capabilities,
       limitations, assumptions, and operating conditions.
     text_origin: original_paraphrase
@@ -174,7 +174,7 @@ controls:
     text_origin: original_paraphrase
   - id: A.7.6
     domain: Data for AI
-    topic: Data preparation and feature engineering
+    topic: Dataset cleaning, labeling, and preprocessing
     summary: Document cleaning, labeling, splitting, and preprocessing steps applied
       to prepare data for modeling.
     text_origin: original_paraphrase
@@ -198,9 +198,9 @@ controls:
     text_origin: original_paraphrase
   - id: A.8.5
     domain: Stakeholder Information
-    topic: Mandatory regulatory disclosures
-    summary: Identify and fulfill legal or statutory obligations to disclose AI
-      system details to regulators or the public.
+    topic: Documented duties to inform interested parties
+    summary: Determine and document the organization's obligations to report
+      information about AI systems to interested parties.
     text_origin: original_paraphrase
   - id: A.9.2
     domain: Use of AI
@@ -210,15 +210,15 @@ controls:
     text_origin: original_paraphrase
   - id: A.9.3
     domain: Use of AI
-    topic: Alignment with intended purpose
-    summary: Verify that AI systems are used only within their documented intended
-      scope and approved operating boundaries.
+    topic: Documented goals for responsible AI use
+    summary: Identify and document the organization's objectives for responsible
+      use of AI systems, and put measures in place to achieve them.
     text_origin: original_paraphrase
   - id: A.9.4
     domain: Use of AI
-    topic: Human oversight and usage boundaries
-    summary: Define human-in-the-loop oversight, operator competencies, and clear
-      rules for intended AI operation.
+    topic: Operation in line with documented intended use
+    summary: Ensure AI systems are deployed and operated according to their intended
+      uses and accompanying documentation, including any required human oversight.
     text_origin: original_paraphrase
   - id: A.10.2
     domain: Third-Party & Customers

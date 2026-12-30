@@ -6,8 +6,8 @@ version: 0.1.0
 license: CC-BY-4.0
 provenance_summary: Practitioner author-judgement crosswalk designed for
   integrated ISMS + AIMS programs. Controls unique to AI ethics, societal harm,
-  statistical dataset quality, user transparency notices, intended-purpose
-  bounds, and human-in-the-loop oversight (A.5.5, A.7.4, A.8.2, A.9.3, A.9.4)
+  statistical dataset quality, user transparency notices, responsible-use
+  objectives, and intended-use conformance (A.5.5, A.7.4, A.8.2, A.9.3, A.9.4)
   are intentionally left unmapped to ISO 27001:2022 Annex A to surface genuine
   governance gaps.
 mappings:

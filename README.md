@@ -4,7 +4,7 @@ An open, copyright-safe control crosswalk and Python CLI mapping **ISO/IEC 27001
 
 Built for GRC, ISMS, and AI-governance practitioners running **integrated ISMS + AIMS programs** who want to:
 - **Reuse audit evidence** across ISO 27001 and ISO 42001 instead of running duplicate assessments.
-- **Surface genuine AI-specific gaps** (controls in ISO 42001 that ISO 27001 does not cover, such as societal impact, dataset bias/quality, user transparency notices, intended-purpose bounds, and human oversight).
+- **Surface genuine AI-specific gaps** (controls in ISO 42001 that ISO 27001 does not cover, such as societal impact, dataset bias/quality, user transparency notices, responsible-use objectives, and intended-use conformance).
 - **Generate a combined Statement of Applicability (SoA) starter CSV** pre-populated with crosswalked controls, NIST references, and suggested shared evidence.
 - **Export machine-readable crosswalks** to CSV, Markdown, and **OSCAL Control Mapping Model JSON** (`mapping-collection`).
 
@@ -18,9 +18,9 @@ Every mapping declares its **relationship type** (`equivalent`, `subset`, `super
 | --- | ---: | ---: | ---: | --- |
 | `iso27001_to_nist_csf2` | 301 | **93 / 93 (100.0%)** | 99 / 106 (93.4%) | **Official NIST OLIR** (NIST CSF 2.0 Reference Tool) |
 | `iso42001_to_iso27001` | 51 | **33 / 38 (86.8%)** | 38 / 93 (40.9%) | Author judgement (5 genuine AI-only gaps left unmapped) |
-| `iso42001_to_nist_airmf` | 83 | **38 / 38 (100.0%)** | 57 / 72 (79.2%) | Author judgement (maps to public-domain NIST AI 100-1) |
+| `iso42001_to_nist_airmf` | 84 | **38 / 38 (100.0%)** | 56 / 72 (77.8%) | Author judgement (maps to public-domain NIST AI 100-1) |
 | `iso42001_to_nist_csf2` | 24 | **23 / 38 (60.5%)** | 21 / 106 (19.8%) | Author judgement (unified cyber + AI governance) |
-| **Total** | **459** | **309 controls across 4 catalogs** | — | **301 official NIST OLIR + 158 author judgement** |
+| **Total** | **460** | **309 controls across 4 catalogs** | — | **301 official NIST OLIR + 159 author judgement** |
 
 See [`docs/methodology.md`](docs/methodology.md) for relationship semantics, confidence criteria, and provenance rules.
 
@@ -79,8 +79,8 @@ Unmapped controls (5):
   - A.5.5 [AI Impact Assessment] Broader societal impact evaluation: Evaluate systemic, environmental, economic, or democratic effects an AI system could have on society.
   - A.7.4 [Data for AI] AI dataset quality standards: Define and verify data accuracy, completeness, representativeness, and bias checks for AI datasets.
   - A.8.2 [Stakeholder Information] Transparency notices for AI users: Provide affected users and stakeholders with accessible information about AI system purpose and limitations.
-  - A.9.3 [Use of AI] Alignment with intended purpose: Verify that AI systems are used only within their documented intended scope and approved operating boundaries.
-  - A.9.4 [Use of AI] Human oversight and usage boundaries: Define human-in-the-loop oversight, operator competencies, and clear rules for intended AI operation.
+  - A.9.3 [Use of AI] Documented goals for responsible AI use: Identify and document the organization's objectives for responsible use of AI systems, and put measures in place to achieve them.
+  - A.9.4 [Use of AI] Operation in line with documented intended use: Ensure AI systems are deployed and operated according to their intended uses and accompanying documentation, including any required human oversight.
 ```
 
 ### Export crosswalks & generate a combined SoA starter
@@ -115,7 +115,7 @@ A zero-dependency interactive explorer lives at [`docs/index.html`](docs/index.h
 ├── schemas/                       # JSON Schema (Draft 2020-12) for catalogs and crosswalks
 ├── src/isomap/                    # Pip-installable Python CLI & library
 ├── tests/                         # Pytest suite (schema, integrity, queries, exporters, CLI)
-├── docs/                          # Methodology, static GitHub Pages viewer, and CI template
+├── docs/                          # Methodology, static GitHub Pages viewer, and generated viewer data
 └── scripts/                       # Helper to regenerate docs/crosswalk-data.json from data/
 ```
 

@@ -1762,7 +1762,7 @@ mappings:
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
-      A.6.6 (Non-disclosure agreements) to GV.RR-03.
+      A.6.6 (Confidentiality undertakings register) to GV.RR-03.
   - source_id: A.6.6
     target_id: GV.RR-04
     relationship: related
@@ -1771,7 +1771,7 @@ mappings:
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
-      A.6.6 (Non-disclosure agreements) to GV.RR-04.
+      A.6.6 (Confidentiality undertakings register) to GV.RR-04.
   - source_id: A.6.7
     target_id: GV.PO-01
     relationship: related
@@ -2275,7 +2275,7 @@ mappings:
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
-      A.8.11 (Data masking and obfuscation) to PR.DS-01.
+      A.8.11 (Sensitive-field obfuscation techniques) to PR.DS-01.
   - source_id: A.8.12
     target_id: PR.DS-01
     relationship: related
@@ -2617,7 +2617,7 @@ mappings:
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
-      A.8.26 (Application security requirements) to PR.DS-01.
+      A.8.26 (Up-front security needs for software) to PR.DS-01.
   - source_id: A.8.26
     target_id: PR.DS-02
     relationship: related
@@ -2626,7 +2626,7 @@ mappings:
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
-      A.8.26 (Application security requirements) to PR.DS-02.
+      A.8.26 (Up-front security needs for software) to PR.DS-02.
   - source_id: A.8.26
     target_id: PR.DS-10
     relationship: related
@@ -2635,7 +2635,7 @@ mappings:
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
-      A.8.26 (Application security requirements) to PR.DS-10.
+      A.8.26 (Up-front security needs for software) to PR.DS-10.
   - source_id: A.8.26
     target_id: PR.PS-06
     relationship: related
@@ -2644,7 +2644,7 @@ mappings:
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
-      A.8.26 (Application security requirements) to PR.PS-06.
+      A.8.26 (Up-front security needs for software) to PR.PS-06.
   - source_id: A.8.27
     target_id: PR.IR-03
     relationship: related

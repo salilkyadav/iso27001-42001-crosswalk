@@ -724,55 +724,65 @@ mappings:
     shared_evidence:
       - AI kill-switch & disengagement procedure
   - source_id: A.9.3
+    target_id: GOVERN 1.2
+    relationship: intersects
+    confidence: medium
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Documenting objectives for responsible AI use puts trustworthy AI
+      characteristics into the organization's procedures for operating AI systems.
+    shared_evidence:
+      - Documented responsible-use objectives
+  - source_id: A.9.3
+    target_id: GOVERN 3.2
+    relationship: intersects
+    confidence: medium
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Responsible-use objectives commonly include human oversight, which
+      depends on defined roles for human-AI configurations.
+    shared_evidence:
+      - Human oversight roles within responsible-use objectives
+  - source_id: A.9.3
+    target_id: MAP 3.5
+    relationship: intersects
+    confidence: medium
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Achieving responsible-use objectives includes deciding where human
+      oversight processes are needed across the AI life cycle.
+    shared_evidence:
+      - Human oversight procedures & review logs
+  - source_id: A.9.4
     target_id: MAP 3.3
     relationship: intersects
     confidence: high
     provenance: author_judgement
     source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
-    rationale: Enforcing alignment with intended purpose directly operationalizes
-      the documented targeted application scope.
+    rationale: Using an AI system according to its intended use depends on the
+      documented targeted application scope.
     shared_evidence:
       - Approved use-case & scope boundary checklist
-  - source_id: A.9.3
+  - source_id: A.9.4
     target_id: MANAGE 1.1
     relationship: related
     confidence: medium
     provenance: author_judgement
     source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
-    rationale: Verifying intended use supports confirming the system achieves its
-      stated objectives within risk bounds.
+    rationale: Checking that an AI system achieves its intended purpose supports
+      confirming that it is being used as intended.
     shared_evidence:
       - Periodic intended-use compliance check
   - source_id: A.9.4
-    target_id: GOVERN 3.2
-    relationship: equivalent
-    confidence: high
-    provenance: author_judgement
-    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
-    rationale: Defining human oversight and operator roles directly matches policies
-      differentiating roles for human-AI configurations.
-    shared_evidence:
-      - Human-in-the-loop oversight policy
-  - source_id: A.9.4
-    target_id: MAP 3.5
-    relationship: equivalent
-    confidence: high
-    provenance: author_judgement
-    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
-    rationale: Operationalizing human oversight boundaries directly aligns with
-      defining, assessing, and documenting human oversight processes.
-    shared_evidence:
-      - Human oversight procedures & review logs
-  - source_id: A.9.4
-    target_id: MAP 3.4
+    target_id: MANAGE 2.4
     relationship: intersects
     confidence: medium
     provenance: author_judgement
     source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
-    rationale: Ensuring operator proficiency supports safe human execution of AI
-      usage boundaries.
+    rationale: Keeping use within intended bounds relies on mechanisms to supersede
+      or disengage AI systems whose outcomes are inconsistent with intended use.
     shared_evidence:
-      - Operator proficiency & certification records
+      - Disengagement & override procedure
   - source_id: A.10.2
     target_id: GOVERN 6.1
     relationship: intersects
