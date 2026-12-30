@@ -64,3 +64,33 @@ def test_iso_catalogs_marked_original_paraphrase():
     for fw_id in ("iso27001_2022", "iso42001_2023"):
         cat = store.catalogs[fw_id]
         assert all(c.text_origin == "original_paraphrase" for c in cat.controls.values())
+
+
+def test_official_pairs_record_nist_label_variant():
+    store = load_store()
+    official = store.crosswalks["iso27001_to_nist_csf2"].mappings
+    counts: dict[str, int] = {}
+    for m in official:
+        assert m.nist_reference_label is not None
+        counts[m.nist_reference_label] = counts.get(m.nist_reference_label, 0) + 1
+    # Counts from the NIST CSF 2.0 Reference Tool export downloaded 2026-12-30.
+    assert counts == {"Annex A Controls": 208, "Control": 57, "Annex A Controls+Control": 36}
+
+
+def test_subset_and_equivalent_rationales_use_matching_wording():
+    """Relationship labels should agree with the wording of their rationales."""
+    store = load_store()
+    conflicting = ("mirror", "parallel", "extend", "partially intersect", "directly match")
+    problems = []
+    for cw in store.crosswalks.values():
+        for m in cw.mappings:
+            if m.provenance != "author_judgement":
+                continue
+            text = m.rationale.lower()
+            if m.relationship == "subset" and any(w in text for w in conflicting):
+                problems.append((cw.crosswalk_id, m.source_id, m.target_id, m.relationship))
+            if m.relationship == "related" and "intersect" in text:
+                problems.append((cw.crosswalk_id, m.source_id, m.target_id, m.relationship))
+            if m.relationship == "intersects" and "directly match" in text:
+                problems.append((cw.crosswalk_id, m.source_id, m.target_id, m.relationship))
+    assert problems == []

@@ -120,7 +120,7 @@ controls:
     text_origin: original_paraphrase
   - id: A.6.2.4
     domain: AI Life Cycle
-    topic: Model verification and validation
+    topic: Model testing against quality and safety criteria
     summary: Define and execute testing, evaluation, verification, and validation
       checks against quality and safety criteria.
     text_origin: original_paraphrase
@@ -211,8 +211,8 @@ controls:
   - id: A.9.3
     domain: Use of AI
     topic: Documented goals for responsible AI use
-    summary: Identify and document the organization's objectives for responsible
-      use of AI systems, and put measures in place to achieve them.
+    summary: Identify and document the organization's goals for using AI
+      responsibly, and put measures in place to achieve them.
     text_origin: original_paraphrase
   - id: A.9.4
     domain: Use of AI

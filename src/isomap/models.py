@@ -87,6 +87,7 @@ class Mapping:
     source_citation: str
     rationale: str
     shared_evidence: tuple[str, ...] = field(default_factory=tuple)
+    nist_reference_label: str | None = None
 
 
 @dataclass(frozen=True)

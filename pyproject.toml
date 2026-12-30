@@ -5,9 +5,9 @@ build-backend = "hatchling.build"
 [project]
 name = "iso27001-42001-crosswalk"
 version = "0.1.0"
-description = "Open crosswalk and CLI mapping ISO/IEC 27001:2022 Annex A, ISO/IEC 42001:2023 Annex A, NIST CSF 2.0, and NIST AI RMF 1.0."
+description = "Open crosswalk and CLI mapping ISO/IEC 27001:2022 Annex A, ISO/IEC 42001:2023 Annex A, NIST CSF 2.0, and NIST AI RMF 1.0. Code is Apache-2.0; mapping data under data/ is CC-BY-4.0."
 readme = "README.md"
-license = { text = "Apache-2.0" }
+license = "Apache-2.0"
 authors = [
     { name = "Salil Kumar Yadav" }
 ]

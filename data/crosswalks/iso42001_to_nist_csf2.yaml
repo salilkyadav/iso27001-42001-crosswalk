@@ -15,8 +15,8 @@ mappings:
     confidence: high
     provenance: author_judgement
     source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
-    rationale: AI governance policy extends enterprise cybersecurity risk management
-      policy.
+    rationale: AI governance policy is a specialized subset of enterprise
+      cybersecurity risk management policy.
     shared_evidence:
       - Enterprise cyber & AI policy
   - source_id: A.2.3
@@ -35,8 +35,8 @@ mappings:
     confidence: high
     provenance: author_judgement
     source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
-    rationale: Periodic AI policy reviews mirror reviewing and updating
-      cybersecurity policy as context shifts.
+    rationale: Periodic AI policy reviews are a specialized subset of
+      reviewing and updating cybersecurity policy as context shifts.
     shared_evidence:
       - Annual policy review records
   - source_id: A.3.2
@@ -45,8 +45,8 @@ mappings:
     confidence: high
     provenance: author_judgement
     source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
-    rationale: Assigning AI roles parallels establishing and communicating
-      cybersecurity risk roles and responsibilities.
+    rationale: Assigning AI roles is a specialized subset of establishing and
+      communicating cybersecurity risk roles and responsibilities.
     shared_evidence:
       - Integrated RACI matrix
   - source_id: A.3.3
@@ -85,8 +85,8 @@ mappings:
     confidence: high
     provenance: author_judgement
     source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
-    rationale: Inventorying AI frameworks and tooling aligns with software,
-      services, and systems inventory.
+    rationale: Inventorying AI frameworks and tooling is a specialized subset
+      of the software, services, and systems inventory.
     shared_evidence:
       - AI software & ML tooling inventory
   - source_id: A.4.5
@@ -175,8 +175,8 @@ mappings:
     confidence: high
     provenance: author_judgement
     source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
-    rationale: Generating and retaining AI event logs aligns directly with log
-      generation for continuous monitoring.
+    rationale: Generating and retaining AI event logs is a specialized subset
+      of log generation for continuous monitoring.
     shared_evidence:
       - Audit & AI event log configuration
   - source_id: A.7.2

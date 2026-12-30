@@ -71,5 +71,9 @@ def validate_all(data_dir: str | Path | None = None, schemas_dir: str | Path | N
             if pair in seen_pairs:
                 errors.append(f"{cw_id}: duplicate mapping pair {pair}")
             seen_pairs.add(pair)
+            if m.provenance == "nist_olir_official" and not m.nist_reference_label:
+                errors.append(f"{cw_id}: official mapping {pair} is missing nist_reference_label")
+            if m.provenance != "nist_olir_official" and m.nist_reference_label:
+                errors.append(f"{cw_id}: nist_reference_label is only valid on official NIST mappings ({pair})")
 
     return errors

@@ -117,6 +117,7 @@ def _load_store_cached(base: Path) -> DataStore:
                 source_citation=m["source_citation"],
                 rationale=m["rationale"],
                 shared_evidence=tuple(m.get("shared_evidence", ())),
+                nist_reference_label=m.get("nist_reference_label"),
             )
             for m in raw["mappings"]
         )

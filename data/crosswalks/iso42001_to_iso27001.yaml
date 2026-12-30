@@ -38,8 +38,8 @@ mappings:
     confidence: high
     provenance: author_judgement
     source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
-    rationale: Scheduled and event-driven AI policy reviews reuse the same annual
-      policy review cadence as ISO 27001 A.5.1.
+    rationale: Scheduled and event-driven AI policy reviews are a specialized
+      part of the periodic policy review required by ISO 27001 A.5.1.
     shared_evidence:
       - Annual policy review log
       - Version-controlled policy change history
@@ -49,8 +49,8 @@ mappings:
     confidence: high
     provenance: author_judgement
     source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
-    rationale: Defining AI governance roles mirrors and extends information security
-      role assignment and RACI governance.
+    rationale: Defining AI governance roles is a specialized subset of
+      information security role assignment and RACI governance.
     shared_evidence:
       - Unified ISMS/AIMS RACI matrix
       - Job descriptions with security & AI governance duties
@@ -81,8 +81,9 @@ mappings:
     confidence: high
     provenance: author_judgement
     source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
-    rationale: Documenting AI system resources extends the enterprise asset
-      inventory to models, datasets, and AI infrastructure.
+    rationale: Documenting AI system resources is a specialized subset of the
+      enterprise asset inventory, covering models, datasets, and AI
+      infrastructure.
     shared_evidence:
       - CMDB / integrated asset & AI system register
   - source_id: A.4.3
@@ -111,8 +112,8 @@ mappings:
     confidence: medium
     provenance: author_judgement
     source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
-    rationale: Inventorying ML frameworks, libraries, and model registries parallels
-      software asset inventory management.
+    rationale: Inventorying ML frameworks, libraries, and model registries is
+      a specialized subset of software asset inventory management.
     shared_evidence:
       - Approved ML tooling & SBOM inventory
   - source_id: A.4.4
@@ -223,7 +224,7 @@ mappings:
     provenance: author_judgement
     source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
     rationale: Specifying AI system requirements and risk boundaries aligns with
-      defining application security requirements up front.
+      specifying security needs for software up front.
     shared_evidence:
       - System requirements & risk specification document
   - source_id: A.6.2.3
@@ -382,8 +383,8 @@ mappings:
     confidence: medium
     provenance: author_judgement
     source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
-    rationale: Tracking dataset provenance and lineage complements metadata labeling
-      of information assets.
+    rationale: Tracking dataset provenance and lineage complements metadata tags and marks
+      applied to information assets.
     shared_evidence:
       - Data lineage graphs and dataset metadata tags
   - source_id: A.7.5
@@ -492,8 +493,8 @@ mappings:
     confidence: high
     provenance: author_judgement
     source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
-    rationale: Vetting third-party AI model and data suppliers is a specialized
-      extension of vendor security risk management.
+    rationale: Vetting third-party AI model and data suppliers is a
+      specialized subset of vendor security risk management.
     shared_evidence:
       - Third-party AI vendor risk assessment questionnaire
   - source_id: A.10.3
@@ -518,11 +519,12 @@ mappings:
       - Annual AI supplier review & model-change notifications
   - source_id: A.10.4
     target_id: A.5.14
-    relationship: related
+    relationship: intersects
     confidence: low
     provenance: author_judgement
     source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
-    rationale: Structured communication of AI boundaries and data handling with
-      customers partially intersects controlled external information exchange.
+    rationale: Structured communication of AI boundaries and data handling
+      with customers partially overlaps with controlled external information
+      exchange, while each control also covers matters the other does not.
     shared_evidence:
       - Customer AI transparency & data-handling briefing

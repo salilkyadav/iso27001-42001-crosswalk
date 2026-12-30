@@ -48,7 +48,7 @@ controls:
     text_origin: original_paraphrase
   - id: A.5.7
     domain: Organizational
-    topic: Actionable threat intelligence
+    topic: Adversary and attack insight gathering
     summary: Gather, evaluate, and apply intelligence on relevant threat actors and
       attack techniques to guide defenses.
     text_origin: original_paraphrase
@@ -228,7 +228,7 @@ controls:
     text_origin: original_paraphrase
   - id: A.5.37
     domain: Organizational
-    topic: Standardized operating procedures
+    topic: Maintained operational runbooks
     summary: Document, maintain, and make accessible operational runbooks for
       critical IT and security systems.
     text_origin: original_paraphrase
@@ -253,7 +253,7 @@ controls:
   - id: A.6.4
     domain: People
     topic: Consequences for policy breaches
-    summary: Maintain and communicate a formal disciplinary process for intentional
+    summary: Maintain and communicate a formal set of consequences for intentional
       or repeated security violations.
     text_origin: original_paraphrase
   - id: A.6.5
@@ -276,7 +276,7 @@ controls:
     text_origin: original_paraphrase
   - id: A.6.8
     domain: People
-    topic: Workforce security event reporting
+    topic: Staff channels for flagging suspected incidents
     summary: Provide simple, timely channels for personnel to report suspected
       security weaknesses or events.
     text_origin: original_paraphrase
@@ -336,15 +336,15 @@ controls:
     text_origin: original_paraphrase
   - id: A.7.10
     domain: Physical
-    topic: Removable and storage media lifecycle
-    summary: Control handling, transport, reuse, and destruction of physical storage
-      media containing sensitive data.
+    topic: Handling of portable disks and tapes
+    summary: Control handling, transport, reuse, and destruction of portable disks,
+      tapes, and drives containing sensitive data.
     text_origin: original_paraphrase
   - id: A.7.11
     domain: Physical
     topic: Utility and power continuity
     summary: Safeguard equipment from outages or fluctuations in power, cooling, and
-      supporting utilities.
+      other facility services.
     text_origin: original_paraphrase
   - id: A.7.12
     domain: Physical
@@ -385,7 +385,7 @@ controls:
   - id: A.8.4
     domain: Technological
     topic: Source code repository protection
-    summary: Restrict read and write access to source code, build artifacts, and
+    summary: Restrict who may read or modify source code, build artifacts, and
       developer tooling.
     text_origin: original_paraphrase
   - id: A.8.5
@@ -414,7 +414,7 @@ controls:
     text_origin: original_paraphrase
   - id: A.8.9
     domain: Technological
-    topic: Hardened configuration management
+    topic: Hardened baseline settings
     summary: Define, enforce, monitor, and review secure baseline configurations
       across infrastructure and software.
     text_origin: original_paraphrase
@@ -510,7 +510,7 @@ controls:
     text_origin: original_paraphrase
   - id: A.8.25
     domain: Technological
-    topic: Secure software development lifecycle
+    topic: Security gates across software engineering
     summary: Establish security gates and engineering practices across design,
       build, test, and maintenance.
     text_origin: original_paraphrase
@@ -528,8 +528,8 @@ controls:
     text_origin: original_paraphrase
   - id: A.8.28
     domain: Technological
-    topic: Secure coding standards
-    summary: Adopt secure coding guidelines and static/peer review practices to
+    topic: Defensive programming rules
+    summary: Adopt defensive coding guidelines and static/peer review practices to
       prevent common code flaws.
     text_origin: original_paraphrase
   - id: A.8.29

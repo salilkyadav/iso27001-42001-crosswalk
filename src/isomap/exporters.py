@@ -47,6 +47,7 @@ def export_csv(store: DataStore, crosswalk_id: str | None = None) -> str:
         "relationship",
         "confidence",
         "provenance",
+        "nist_reference_label",
         "source_citation",
         "rationale",
         "shared_evidence",
@@ -66,6 +67,7 @@ def export_csv(store: DataStore, crosswalk_id: str | None = None) -> str:
                 m.relationship,
                 m.confidence,
                 m.provenance,
+                m.nist_reference_label or "",
                 m.source_citation,
                 m.rationale,
                 "; ".join(m.shared_evidence),
@@ -126,6 +128,8 @@ def export_oscal_mapping(store: DataStore, crosswalk_id: str | None = None) -> s
             ]
             for ev in m.shared_evidence:
                 props.append({"name": "shared-evidence", "ns": ISOMAP_NS, "value": ev})
+            if m.nist_reference_label:
+                props.append({"name": "nist-reference-label", "ns": ISOMAP_NS, "value": m.nist_reference_label})
             relationship = OSCAL_RELATIONSHIP_MAP.get(m.relationship, "intersects-with")
             entry: dict = {
                 "uuid": map_uuid,
@@ -190,26 +194,65 @@ def export_oscal_mapping(store: DataStore, crosswalk_id: str | None = None) -> s
     return json.dumps(doc, indent=2) + "\n"
 
 
-def generate_soa_csv(store: DataStore) -> str:
-    """Generate a combined ISMS (ISO 27001:2022) + AIMS (ISO 42001:2023) Statement of Applicability starter CSV."""
+SOA_HEADER_FIELDS: tuple[tuple[str, str], ...] = (
+    ("Document title", "Combined Statement of Applicability (SoA) starter: ISMS (ISO/IEC 27001:2022) and AIMS (ISO/IEC 42001:2023)"),
+    ("Document ID", "[Complete: e.g. SOA-001]"),
+    ("SoA version", "[Complete: e.g. 0.1 draft]"),
+    ("Document status", "Draft starter - not approved"),
+    ("Organization", "[Complete: legal entity name]"),
+    ("ISMS scope", "[Complete: scope of the information security management system, ISO/IEC 27001 clause 4.3]"),
+    ("AIMS scope", "[Complete: scope of the AI management system, ISO/IEC 42001 clause 4.3]"),
+    ("ISMS reference", "ISO/IEC 27001:2022 (Annex A controls)"),
+    ("AIMS reference", "ISO/IEC 42001:2023 (Annex A controls)"),
+    ("Risk assessment reference", "[Complete: risk assessment and risk treatment methodology, version and date]"),
+    ("Document owner", "[Complete: role accountable for maintaining this SoA]"),
+    ("Prepared by", "[Complete: name and role]"),
+    ("Reviewed by", "[Complete: name and role]"),
+    ("Approved by", "[Complete: name and role of approving authority]"),
+    ("Approval date", "[Complete: YYYY-MM-DD]"),
+    ("Effective date", "[Complete: YYYY-MM-DD]"),
+    ("Next review date", "[Complete: YYYY-MM-DD]"),
+    ("Classification", "[Complete: e.g. Internal]"),
+)
+
+SOA_COLUMNS: tuple[str, ...] = (
+    "Standard",
+    "Control ID",
+    "Domain",
+    "Topic (Paraphrased)",
+    "Summary (Paraphrased)",
+    "Applicable (Yes/No)",
+    "Reason Control Is Necessary",
+    "Inclusion/Exclusion Justification",
+    "Implementation Status",
+    "Control Owner",
+    "Evidence Reference",
+    "Crosswalked ISO Counterparts",
+    "NIST CSF 2.0 Refs",
+    "NIST AI RMF 1.0 Refs",
+    "Suggested Shared Evidence",
+    "Last Reviewed",
+    "Audit Notes",
+)
+
+
+def generate_soa_csv(store: DataStore, include_header: bool = True) -> str:
+    """Generate a combined ISMS (ISO 27001:2022) + AIMS (ISO 42001:2023) Statement of Applicability starter CSV.
+
+    The file starts with a document-control header block (scope, standard editions, SoA version,
+    owner, review and approval, dates), followed by a blank line and the control register.
+    The register records, for every Annex A control of both standards, whether it is applicable,
+    why it is necessary, the justification for including or excluding it, and its implementation
+    status, as ISO/IEC 27001 clause 6.1.3 d) expects of a Statement of Applicability.
+    """
     buf = io.StringIO()
     writer = csv.writer(buf, lineterminator="\n")
-    writer.writerow([
-        "Standard",
-        "Control ID",
-        "Domain",
-        "Topic (Paraphrased)",
-        "Summary (Paraphrased)",
-        "Applicable (Yes/No)",
-        "Inclusion/Exclusion Justification",
-        "Implementation Status",
-        "Control Owner",
-        "Crosswalked ISO Counterparts",
-        "NIST CSF 2.0 Refs",
-        "NIST AI RMF 1.0 Refs",
-        "Suggested Shared Evidence",
-        "Audit Notes",
-    ])
+    if include_header:
+        writer.writerow(["Field", "Value"])
+        for field_name, value in SOA_HEADER_FIELDS:
+            writer.writerow([field_name, value])
+        writer.writerow([])
+    writer.writerow(list(SOA_COLUMNS))
 
     for fw_id in ("iso27001_2022", "iso42001_2023"):
         cat = store.catalogs[fw_id]
@@ -229,13 +272,16 @@ def generate_soa_csv(store: DataStore) -> str:
                 ctrl.topic,
                 ctrl.summary,
                 "TBD",
+                "[Complete: risk assessment / legal or regulatory requirement / contractual obligation / business requirement]",
                 "",
                 "Not Started",
+                "",
                 "",
                 "; ".join(iso_refs),
                 "; ".join(csf_refs),
                 "; ".join(ai_refs),
                 "; ".join(evidence),
+                "",
                 "",
             ])
     return buf.getvalue()

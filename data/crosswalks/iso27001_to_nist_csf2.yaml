@@ -22,6 +22,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -31,6 +32,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -40,6 +42,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -49,6 +52,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -58,6 +62,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -67,6 +72,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -76,6 +82,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -85,6 +92,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -94,6 +102,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -103,6 +112,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -112,6 +122,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -121,6 +132,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -130,6 +142,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -139,6 +152,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -148,6 +162,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -157,6 +172,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -166,6 +182,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -175,6 +192,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -184,6 +202,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -193,6 +212,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -202,6 +222,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -211,6 +232,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -220,6 +242,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -229,6 +252,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -238,6 +262,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -247,6 +272,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -256,6 +282,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -265,6 +292,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -274,51 +302,57 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
-      A.5.7 (Actionable threat intelligence) to DE.AE-07.
+      A.5.7 (Adversary and attack insight gathering) to DE.AE-07.
   - source_id: A.5.7
     target_id: ID.RA-02
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
-      A.5.7 (Actionable threat intelligence) to ID.RA-02.
+      A.5.7 (Adversary and attack insight gathering) to ID.RA-02.
   - source_id: A.5.7
     target_id: ID.RA-03
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
-      A.5.7 (Actionable threat intelligence) to ID.RA-03.
+      A.5.7 (Adversary and attack insight gathering) to ID.RA-03.
   - source_id: A.5.7
     target_id: ID.RA-05
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
-      A.5.7 (Actionable threat intelligence) to ID.RA-05.
+      A.5.7 (Adversary and attack insight gathering) to ID.RA-05.
   - source_id: A.5.7
     target_id: ID.RA-06
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
-      A.5.7 (Actionable threat intelligence) to ID.RA-06.
+      A.5.7 (Adversary and attack insight gathering) to ID.RA-06.
   - source_id: A.5.8
     target_id: GV.OC-05
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -328,6 +362,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -337,6 +372,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -346,6 +382,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -355,6 +392,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -364,6 +402,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -373,6 +412,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -382,6 +422,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -391,6 +432,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -400,6 +442,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -409,6 +452,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -418,6 +462,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -427,6 +472,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -436,6 +482,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -445,6 +492,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -454,6 +502,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -463,6 +512,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -472,6 +522,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -481,6 +532,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -490,6 +542,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -499,6 +552,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -508,6 +562,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -517,6 +572,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -526,6 +582,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -535,6 +592,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -544,6 +602,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -553,6 +612,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -562,6 +622,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -571,6 +632,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -580,6 +642,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -589,6 +652,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -598,6 +662,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -607,6 +672,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -616,6 +682,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -625,6 +692,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -634,6 +702,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -643,6 +712,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -652,6 +722,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -661,6 +732,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -670,6 +742,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -679,6 +752,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -688,6 +762,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -697,6 +772,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -706,6 +782,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -715,6 +792,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -724,6 +802,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -733,6 +812,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -742,6 +822,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -751,6 +832,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -760,6 +842,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -769,6 +852,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -778,6 +862,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -787,6 +872,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -796,6 +882,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -805,6 +892,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -814,6 +902,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -823,6 +912,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -832,6 +922,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -841,6 +932,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -850,6 +942,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -859,6 +952,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -868,6 +962,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -877,6 +972,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -886,6 +982,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -895,6 +992,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -904,6 +1002,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -913,6 +1012,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -922,6 +1022,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -931,6 +1032,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -940,6 +1042,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -949,6 +1052,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -958,6 +1062,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -967,6 +1072,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -976,6 +1082,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -985,6 +1092,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -994,6 +1102,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1003,6 +1112,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1012,6 +1122,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1021,6 +1132,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1030,6 +1142,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1039,6 +1152,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1048,6 +1162,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1057,6 +1172,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1066,6 +1182,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1075,6 +1192,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1084,6 +1202,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1093,6 +1212,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1102,6 +1222,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1111,6 +1232,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1120,6 +1242,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1129,6 +1252,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1138,6 +1262,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1147,6 +1272,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1156,6 +1282,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1165,6 +1292,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1174,6 +1302,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1183,6 +1312,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1192,6 +1322,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1201,6 +1332,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1210,6 +1342,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1219,6 +1352,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1228,6 +1362,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1237,6 +1372,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1246,6 +1382,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1255,6 +1392,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1264,6 +1402,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1273,6 +1412,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1282,6 +1422,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1291,6 +1432,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1300,6 +1442,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1309,6 +1452,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1318,6 +1462,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1327,6 +1472,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1336,6 +1482,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1345,6 +1492,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1354,6 +1502,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1363,6 +1512,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1372,6 +1522,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1381,6 +1532,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1390,6 +1542,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1399,6 +1552,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1408,6 +1562,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1417,6 +1572,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1426,6 +1582,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1435,6 +1592,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1444,6 +1602,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1453,6 +1612,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1462,6 +1622,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1471,6 +1632,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1480,6 +1642,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1489,6 +1652,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1498,6 +1662,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1507,6 +1672,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1516,6 +1682,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1525,6 +1692,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1534,6 +1702,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1543,6 +1712,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1552,6 +1722,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1561,6 +1732,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1570,15 +1742,17 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
-      A.5.37 (Standardized operating procedures) to GV.PO-01.
+      A.5.37 (Maintained operational runbooks) to GV.PO-01.
   - source_id: A.6.1
     target_id: GV.PO-01
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1588,6 +1762,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1597,6 +1772,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1606,6 +1782,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1615,6 +1792,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1624,6 +1802,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1633,6 +1812,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1642,6 +1822,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1651,6 +1832,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1660,6 +1842,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1669,6 +1852,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1678,6 +1862,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1687,6 +1872,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1696,6 +1882,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1705,6 +1892,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1714,6 +1902,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1723,6 +1912,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1732,6 +1922,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1741,6 +1932,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1750,6 +1942,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1759,6 +1952,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1768,6 +1962,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1777,6 +1972,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1786,6 +1982,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1795,33 +1992,37 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
-      A.6.8 (Workforce security event reporting) to GV.PO-01.
+      A.6.8 (Staff channels for flagging suspected incidents) to GV.PO-01.
   - source_id: A.6.8
     target_id: GV.RR-04
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
-      A.6.8 (Workforce security event reporting) to GV.RR-04.
+      A.6.8 (Staff channels for flagging suspected incidents) to GV.RR-04.
   - source_id: A.6.8
     target_id: RS.MA-02
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
-      A.6.8 (Workforce security event reporting) to RS.MA-02.
+      A.6.8 (Staff channels for flagging suspected incidents) to RS.MA-02.
   - source_id: A.7.1
     target_id: PR.AA-06
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1831,6 +2032,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1840,6 +2042,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1849,6 +2052,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1858,6 +2062,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1867,6 +2072,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1876,6 +2082,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1885,6 +2092,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1894,6 +2102,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1903,6 +2112,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1912,6 +2122,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1921,6 +2132,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1930,24 +2142,27 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
-      A.7.10 (Removable and storage media lifecycle) to ID.AM-08.
+      A.7.10 (Handling of portable disks and tapes) to ID.AM-08.
   - source_id: A.7.10
     target_id: PR.DS-01
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
-      A.7.10 (Removable and storage media lifecycle) to PR.DS-01.
+      A.7.10 (Handling of portable disks and tapes) to PR.DS-01.
   - source_id: A.7.11
     target_id: PR.IR-02
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1957,6 +2172,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1966,6 +2182,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1975,6 +2192,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1984,6 +2202,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -1993,6 +2212,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2002,6 +2222,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2011,6 +2232,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2020,6 +2242,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2029,6 +2252,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2038,6 +2262,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2047,6 +2272,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2056,6 +2282,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2065,6 +2292,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2074,6 +2302,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2083,6 +2312,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2092,6 +2322,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2101,6 +2332,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2110,6 +2342,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2119,6 +2352,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2128,6 +2362,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2137,6 +2372,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2146,6 +2382,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2155,6 +2392,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2164,6 +2402,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2173,6 +2412,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2182,6 +2422,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2191,6 +2432,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2200,6 +2442,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2209,6 +2452,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2218,6 +2462,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2227,6 +2472,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2236,6 +2482,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2245,6 +2492,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2254,15 +2502,17 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
-      A.8.9 (Hardened configuration management) to PR.PS-01.
+      A.8.9 (Hardened baseline settings) to PR.PS-01.
   - source_id: A.8.10
     target_id: PR.DS-01
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2272,6 +2522,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2281,6 +2532,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2290,6 +2542,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2299,6 +2552,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2308,6 +2562,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2317,6 +2572,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2326,6 +2582,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2335,6 +2592,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2344,6 +2602,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2353,6 +2612,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2362,6 +2622,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2371,6 +2632,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2380,6 +2642,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2389,6 +2652,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2398,6 +2662,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2407,6 +2672,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2416,6 +2682,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2425,6 +2692,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2434,6 +2702,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2443,6 +2712,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2452,6 +2722,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2461,6 +2732,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2470,6 +2742,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2479,6 +2752,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2488,6 +2762,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2497,6 +2772,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2506,6 +2782,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2515,6 +2792,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2524,6 +2802,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2533,6 +2812,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2542,6 +2822,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2551,6 +2832,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2560,6 +2842,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2569,6 +2852,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2578,6 +2862,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2587,6 +2872,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2596,6 +2882,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2605,15 +2892,17 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
-      A.8.25 (Secure software development lifecycle) to PR.PS-06.
+      A.8.25 (Security gates across software engineering) to PR.PS-06.
   - source_id: A.8.26
     target_id: PR.DS-01
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2623,6 +2912,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2632,6 +2922,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2641,6 +2932,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2650,6 +2942,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2659,15 +2952,17 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls+Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
-      A.8.28 (Secure coding standards) to PR.PS-06.
+      A.8.28 (Defensive programming rules) to PR.PS-06.
   - source_id: A.8.29
     target_id: PR.PS-06
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2677,6 +2972,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2686,6 +2982,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2695,6 +2992,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2704,6 +3002,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Annex A Controls"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2713,6 +3012,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
@@ -2722,6 +3022,7 @@ mappings:
     relationship: related
     confidence: high
     provenance: nist_olir_official
+    nist_reference_label: "Control"
     source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
       References (https://www.nist.gov/cyberframework/informative-references)
     rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking

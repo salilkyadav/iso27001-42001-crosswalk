@@ -52,6 +52,7 @@ def build_payload() -> dict:
                     "source_citation": m.source_citation,
                     "rationale": m.rationale,
                     "shared_evidence": list(m.shared_evidence),
+                    **({"nist_reference_label": m.nist_reference_label} if m.nist_reference_label else {}),
                 }
                 for m in cw.mappings
             ],

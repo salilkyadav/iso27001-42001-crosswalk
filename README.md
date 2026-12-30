@@ -5,7 +5,7 @@ An open, copyright-safe control crosswalk and Python CLI mapping **ISO/IEC 27001
 Built for GRC, ISMS, and AI-governance practitioners running **integrated ISMS + AIMS programs** who want to:
 - **Reuse audit evidence** across ISO 27001 and ISO 42001 instead of running duplicate assessments.
 - **Surface genuine AI-specific gaps** (controls in ISO 42001 that ISO 27001 does not cover, such as societal impact, dataset bias/quality, user transparency notices, responsible-use objectives, and intended-use conformance).
-- **Generate a combined Statement of Applicability (SoA) starter CSV** pre-populated with crosswalked controls, NIST references, and suggested shared evidence.
+- **Generate a combined Statement of Applicability (SoA) starter CSV** with a document-control header (scope, standard editions, SoA version, owner, review and approval, dates) and a control register pre-populated with crosswalked controls, NIST references, and suggested shared evidence.
 - **Export machine-readable crosswalks** to CSV, Markdown, and **OSCAL Control Mapping Model JSON** (`mapping-collection`).
 
 ---
@@ -48,7 +48,7 @@ Sample output:
 
 ```text
 ISO/IEC 42001:2023 Annex A — A.6.2.4 (AI Life Cycle)
-  Topic:   Model verification and validation
+  Topic:   Model testing against quality and safety criteria
   Summary: Define and execute testing, evaluation, verification, and validation checks against quality and safety criteria.
   Mappings (7):
     -> [iso27001_2022] A.8.29 (intersects | high | Author judgement)
@@ -79,7 +79,7 @@ Unmapped controls (5):
   - A.5.5 [AI Impact Assessment] Broader societal impact evaluation: Evaluate systemic, environmental, economic, or democratic effects an AI system could have on society.
   - A.7.4 [Data for AI] AI dataset quality standards: Define and verify data accuracy, completeness, representativeness, and bias checks for AI datasets.
   - A.8.2 [Stakeholder Information] Transparency notices for AI users: Provide affected users and stakeholders with accessible information about AI system purpose and limitations.
-  - A.9.3 [Use of AI] Documented goals for responsible AI use: Identify and document the organization's objectives for responsible use of AI systems, and put measures in place to achieve them.
+  - A.9.3 [Use of AI] Documented goals for responsible AI use: Identify and document the organization's goals for using AI responsibly, and put measures in place to achieve them.
   - A.9.4 [Use of AI] Operation in line with documented intended use: Ensure AI systems are deployed and operated according to their intended uses and accompanying documentation, including any required human oversight.
 ```
 
@@ -93,12 +93,37 @@ isomap export --format markdown --crosswalk iso42001_to_iso27001 -o iso-crosswal
 # Export OSCAL Control Mapping Model JSON (mapping-collection)
 isomap export --format oscal --crosswalk iso42001_to_iso27001 -o iso42001-to-27001.oscal.json
 
-# Generate a 131-row combined ISMS + AIMS Statement of Applicability starter CSV
+# Generate a combined ISMS + AIMS Statement of Applicability starter CSV
+# (document-control header block, then 131 control rows; add --no-header for the register only)
 isomap soa -o combined-soa-starter.csv
 
 # Validate all YAML files against JSON Schemas and referential integrity rules
 isomap validate
 ```
+
+### Statement of Applicability starter
+
+`isomap soa` writes a CSV that opens with a document-control header block, followed by a blank line and the control register:
+
+- **Header block** (`Field,Value` rows): document title and ID, SoA version, document status, organization, ISMS scope, AIMS scope, the ISMS and AIMS standard editions (ISO/IEC 27001:2022 and ISO/IEC 42001:2023), risk assessment reference, document owner, prepared/reviewed/approved by, approval date, effective date, next review date, and classification. Fields to fill in are marked `[Complete: ...]`.
+- **Control register**: one row for each of the 93 ISO/IEC 27001:2022 and 38 ISO/IEC 42001:2023 Annex A controls, with columns for applicability, **Reason Control Is Necessary** (risk assessment, legal or regulatory requirement, contractual obligation, or business requirement), inclusion/exclusion justification, implementation status, control owner, evidence reference, crosswalked ISO counterparts, NIST CSF 2.0 and AI RMF references, suggested shared evidence, last reviewed date, and audit notes.
+
+Together these cover what ISO/IEC 27001 clause 6.1.3 d) expects a Statement of Applicability to record: the necessary controls, the justification for including them, whether they are implemented, and the justification for excluding any Annex A control. It is a starter: complete every `[Complete: ...]` field and every `TBD`, and have the SoA reviewed and approved before an audit. Use `--no-header` if you want only the register, for example to import it into another tool.
+
+### Reverse gap list (ISO 27001 → ISO 42001)
+
+`isomap gaps --from 27001 --to 42001` lists the ISO 27001 controls that have no ISO 42001 counterpart in the crosswalk. The output (and the JSON `note` field) explains that such a control is **not** a gap in the AIMS: the ISO 42001 crosswalk only links the ISO 27001 controls that overlap with AI management. The AI-specific gaps are the ISO 42001 controls listed by `isomap gaps --from 42001 --to 27001`.
+
+### Validating OSCAL exports
+
+The OSCAL Control Mapping Model exports are checked with NIST oscal-cli 3.2.0 in CI (the `oscal-validation` job downloads the pinned release from Maven Central and verifies its SHA-256). To run the same check locally:
+
+```bash
+isomap export --format oscal -o all.oscal.json
+oscal-cli validate all.oscal.json
+```
+
+`related` is exported as `related-to` qualified with the project namespace `https://github.com/salilkyadav/iso27001-42001-crosswalk/ns`, because `related-to` is not one of the relationship values defined by the OSCAL Control Mapping Model. See [`docs/methodology.md`](docs/methodology.md).
 
 ### Interactive Static Viewer (GitHub Pages)
 

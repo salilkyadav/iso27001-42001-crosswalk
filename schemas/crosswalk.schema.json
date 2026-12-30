@@ -112,6 +112,15 @@
               "author_judgement"
             ]
           },
+          "nist_reference_label": {
+            "type": "string",
+            "enum": [
+              "Annex A Controls",
+              "Control",
+              "Annex A Controls+Control"
+            ],
+            "description": "How the NIST CSF 2.0 Reference Tool labelled the ISO/IEC 27001:2022 reference for this official pair. Recorded only on nist_olir_official mappings."
+          },
           "source_citation": {
             "type": "string",
             "minLength": 4

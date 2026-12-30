@@ -14,6 +14,21 @@ Relationships follow set-theory semantics aligned with **NIST OLIR (NIST IR 8278
 | `intersects` | `intersects-with` | Source and target overlap meaningfully (allowing shared evidence), but each also includes unique requirements not covered by the other. |
 | `related` | `related-to` | Source and target support or reinforce each other operationally without direct set containment. Also used conservatively for official NIST CSF 2.0 Reference Tool informative references, which do not publish per-pair set-theory labels in the Reference Tool workbook. |
 
+### Keeping labels and rationales consistent
+
+For author-judgement mappings, the rationale is worded to match the relationship label:
+
+- `subset` rationales describe the source control as a specialized subset, specialized part, or component of the target.
+- `intersects` rationales describe overlap, where each control also covers matters the other does not.
+- `related` rationales describe support, dependency, or complementarity without claiming overlap or containment.
+- `equivalent` rationales describe controls that directly match in outcome.
+
+A review pass reconciled rationales that used wording from a different relationship (for example, a `subset` whose rationale said the source "mirrors and extends" the target). One label was changed: ISO 42001 `A.10.4` → ISO 27001 `A.5.14` moved from `related` to `intersects`, because its rationale describes a partial overlap. `tests/test_data_integrity.py` checks for the wording patterns that were reconciled.
+
+### NIST reference label variant
+
+Each official mapping in `iso27001_to_nist_csf2.yaml` records `nist_reference_label`, the label the NIST CSF 2.0 Reference Tool used for the ISO/IEC 27001:2022 reference: `Annex A Controls` (208 pairs), `Control` (57 pairs), or `Annex A Controls+Control` (36 pairs, listed under both labels). The label does not change the pair itself. It is exported in the CSV (`nist_reference_label` column) and in the OSCAL export (namespaced `nist-reference-label` property), and `isomap validate` checks that every official mapping has one and that judgement mappings do not.
+
 In the OSCAL export, `related` is emitted as `related-to`. Because `related-to` is not one of the relationship values defined by the OSCAL Control Mapping Model (`equivalent-to`, `equal-to`, `subset-of`, `superset-of`, `intersects-with`, `no-relationship`), it is qualified with the project namespace `https://github.com/salilkyadav/iso27001-42001-crosswalk/ns`. Custom properties in the export (`confidence`, `provenance`, `source-citation`, `shared-evidence`, `crosswalk-id`, `mapping-method`) carry the same namespace.
 
 ## Confidence Levels

@@ -169,8 +169,8 @@ mappings:
     confidence: medium
     provenance: author_judgement
     source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
-    rationale: Documenting compute and runtime infrastructure supports complete AI
-      system inventorying.
+    rationale: Documenting compute and runtime infrastructure is one component
+      of a complete AI system inventory.
     shared_evidence:
       - AI compute infrastructure register
   - source_id: A.4.5
@@ -268,8 +268,8 @@ mappings:
     confidence: high
     provenance: author_judgement
     source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
-    rationale: Evaluating broader societal impacts extends impact analysis to
-      systemic and community-level effects.
+    rationale: Evaluating broader societal impacts is the systemic, community-
+      level part of impact likelihood and magnitude analysis.
     shared_evidence:
       - Societal impact assessment record
   - source_id: A.5.5
@@ -399,7 +399,9 @@ mappings:
     provenance: author_judgement
     source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
     rationale: Documenting test sets, metrics, and tools during verification
-      directly matches MEASURE 2.1.
+      overlaps closely with the evaluation sets, metrics, and tools this
+      outcome calls for, while verification also covers test execution and
+      results.
     shared_evidence:
       - TEVV test dataset & tooling report
   - source_id: A.6.2.4
