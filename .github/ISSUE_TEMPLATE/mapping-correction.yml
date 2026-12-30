@@ -1,0 +1,47 @@
+name: Mapping Correction or Proposal
+description: Propose a new control mapping, relationship adjustment, or rationale improvement.
+title: "[mapping]: "
+labels: ["mapping", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Copyright reminder:** Never paste official ISO/IEC control titles or text. Use control identifiers and your own words only.
+  - type: dropdown
+    id: crosswalk
+    attributes:
+      label: Crosswalk
+      options:
+        - iso42001_to_iso27001
+        - iso42001_to_nist_airmf
+        - iso42001_to_nist_csf2
+        - iso27001_to_nist_csf2
+    validations:
+      required: true
+  - type: input
+    id: control_pair
+    attributes:
+      label: Control Pair (Source -> Target)
+      placeholder: "e.g., A.6.2.4 -> A.8.29"
+    validations:
+      required: true
+  - type: dropdown
+    id: relationship
+    attributes:
+      label: Proposed Relationship
+      options:
+        - equivalent
+        - subset
+        - superset
+        - intersects
+        - related
+        - remove-mapping
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Rationale & Shared Evidence
+      description: Explain why this relationship holds and what audit artifacts can be reused.
+    validations:
+      required: true

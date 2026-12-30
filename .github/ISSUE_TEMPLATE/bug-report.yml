@@ -1,0 +1,17 @@
+name: Bug Report
+description: Report a bug in the isomap CLI, exporters, schema validation, or HTML viewer.
+title: "[bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug and include the exact command or output.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Python & OS Version
+      placeholder: "e.g., Python 3.12 on Ubuntu 24.04"

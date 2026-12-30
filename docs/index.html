@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ISO/IEC 27001:2022 &amp; ISO/IEC 42001:2023 Open Crosswalk Explorer</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-2: #0b1220;
+      --border: #334155;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --green: #34d399;
+      --amber: #fbbf24;
+      --purple: #a78bfa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      background: var(--surface-2);
+      border-bottom: 1px solid var(--border);
+      padding: 1.5rem 2rem;
+    }
+    header h1 { margin: 0 0 0.25rem; font-size: 1.5rem; }
+    header p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    main { max-width: 1280px; margin: 0 auto; padding: 1.5rem 2rem 3rem; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+    }
+    .card .num { font-size: 1.75rem; font-weight: 700; color: var(--accent); }
+    .card .lbl { color: var(--muted); font-size: 0.85rem; }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+    }
+    .controls input, .controls select {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.5rem 0.75rem;
+      font-size: 0.9rem;
+    }
+    .controls input { flex: 1 1 260px; }
+    .tabs { display: flex; gap: 0.5rem; margin-bottom: 1rem; }
+    .tab {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+    .tab.active { background: var(--accent); color: #0b1220; font-weight: 600; border-color: var(--accent); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      font-size: 0.88rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.65rem 0.8rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th { background: var(--surface-2); color: var(--muted); font-weight: 600; }
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.45rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .b-olir { background: rgba(52,211,153,0.18); color: var(--green); }
+    .b-author { background: rgba(167,139,250,0.18); color: var(--purple); }
+    .b-rel { background: rgba(56,189,248,0.16); color: var(--accent); }
+    .muted { color: var(--muted); font-size: 0.82rem; }
+    .evidence { color: var(--amber); font-size: 0.8rem; margin-top: 0.25rem; }
+    footer {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ISO/IEC 27001:2022 &amp; ISO/IEC 42001:2023 Open Crosswalk Explorer</h1>
+    <p>Integrated ISMS + AIMS control mappings to NIST CSF 2.0 and NIST AI RMF 1.0 — code Apache-2.0, data CC BY 4.0.</p>
+  </header>
+  <main>
+    <div class="cards" id="statsCards"></div>
+    <div class="tabs">
+      <button class="tab active" data-tab="mappings">Crosswalk Mappings</button>
+      <button class="tab" data-tab="gaps">ISO 42001 → ISO 27001 Gaps (5 AI-Only Controls)</button>
+    </div>
+    <div id="mappingsPanel">
+      <div class="controls">
+        <input type="search" id="searchBox" placeholder="Search control ID, topic, rationale, or evidence (e.g. A.6.2.4, GV.PO-01, GOVERN 1.2)..." />
+        <select id="cwSelect"><option value="all">All Crosswalks</option></select>
+        <select id="relSelect">
+          <option value="all">All Relationships</option>
+          <option value="equivalent">equivalent</option>
+          <option value="subset">subset</option>
+          <option value="superset">superset</option>
+          <option value="intersects">intersects</option>
+          <option value="related">related</option>
+        </select>
+        <select id="provSelect">
+          <option value="all">All Provenance</option>
+          <option value="nist_olir_official">NIST OLIR Official</option>
+          <option value="author_judgement">Author Judgement</option>
+        </select>
+      </div>
+      <p class="muted" id="countLine"></p>
+      <table>
+        <thead>
+          <tr>
+            <th>Source</th>
+            <th>Target</th>
+            <th>Relationship</th>
+            <th>Provenance</th>
+            <th>Rationale &amp; Shared Evidence</th>
+          </tr>
+        </thead>
+        <tbody id="mapBody"></tbody>
+      </table>
+    </div>
+    <div id="gapsPanel" style="display:none;">
+      <p class="muted">ISO/IEC 42001:2023 Annex A controls intentionally left unmapped to ISO/IEC 27001:2022 Annex A because they represent genuine AI-specific governance requirements:</p>
+      <table>
+        <thead>
+          <tr><th>Control ID</th><th>Domain</th><th>Topic (Paraphrased)</th><th>Summary (Paraphrased)</th></tr>
+        </thead>
+        <tbody id="gapsBody"></tbody>
+      </table>
+    </div>
+    <footer>
+      <strong>Copyright Disclaimer:</strong> ISO/IEC 27001:2022 and ISO/IEC 42001:2023 are copyrighted by ISO/IEC.
+      This viewer displays only public control identifiers and original paraphrased summaries. Users must hold licensed copies of the standards.
+      NIST CSF 2.0 and NIST AI RMF 1.0 are U.S. Government public-domain works.
+      Maintained by <a href="https://github.com/salilkyadav/iso27001-42001-crosswalk">Salil Kumar Yadav (salilkyadav)</a>.
+    </footer>
+  </main>
+  <script>
+    function esc(s) {
+      return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    }
+    let DATA = null;
+    async function init() {
+      const resp = await fetch("./crosswalk-data.json");
+      DATA = await resp.json();
+      const s = DATA.stats;
+      document.getElementById("statsCards").innerHTML = [
+        ["309", "Controls across 4 catalogs"],
+        [String(s.total_mappings), "Total crosswalk mappings"],
+        [String(s.provenance_totals.nist_olir_official || 0), "Official NIST OLIR pairs (93/93 27001)"],
+        [String(s.provenance_totals.author_judgement || 0), "Practitioner author-judgement pairs"],
+      ].map(([n, l]) => `<div class="card"><div class="num">${esc(n)}</div><div class="lbl">${esc(l)}</div></div>`).join("");
+
+      const cwSel = document.getElementById("cwSelect");
+      for (const cw of DATA.crosswalks) {
+        const opt = document.createElement("option");
+        opt.value = cw.crosswalk_id;
+        opt.textContent = `${cw.crosswalk_id} (${cw.mappings.length})`;
+        cwSel.appendChild(opt);
+      }
+
+      document.getElementById("gapsBody").innerHTML = DATA.gaps.iso42001_to_iso27001.map(g =>
+        `<tr><td><strong>${esc(g.id)}</strong></td><td>${esc(g.domain)}</td><td>${esc(g.topic)}</td><td>${esc(g.summary)}</td></tr>`
+      ).join("");
+
+      for (const id of ["searchBox", "cwSelect", "relSelect", "provSelect"]) {
+        document.getElementById(id).addEventListener("input", render);
+        document.getElementById(id).addEventListener("change", render);
+      }
+      document.querySelectorAll(".tab").forEach(btn => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          const isGap = btn.dataset.tab === "gaps";
+          document.getElementById("mappingsPanel").style.display = isGap ? "none" : "block";
+          document.getElementById("gapsPanel").style.display = isGap ? "block" : "none";
+        });
+      });
+      render();
+    }
+
+    function render() {
+      const q = document.getElementById("searchBox").value.trim().toLowerCase();
+      const cwFilter = document.getElementById("cwSelect").value;
+      const relFilter = document.getElementById("relSelect").value;
+      const provFilter = document.getElementById("provSelect").value;
+      const rows = [];
+
+      for (const cw of DATA.crosswalks) {
+        if (cwFilter !== "all" && cw.crosswalk_id !== cwFilter) continue;
+        const srcCat = DATA.catalogs[cw.source_framework].controls;
+        const tgtCat = DATA.catalogs[cw.target_framework].controls;
+        for (const m of cw.mappings) {
+          if (relFilter !== "all" && m.relationship !== relFilter) continue;
+          if (provFilter !== "all" && m.provenance !== provFilter) continue;
+          const sc = srcCat[m.source_id];
+          const tc = tgtCat[m.target_id];
+          const hay = `${m.source_id} ${sc.topic} ${m.target_id} ${tc.topic} ${m.rationale} ${m.shared_evidence.join(" ")}`.toLowerCase();
+          if (q && !hay.includes(q)) continue;
+          rows.push({ cw, m, sc, tc });
+        }
+      }
+
+      document.getElementById("countLine").textContent = `Showing ${rows.length} mapping(s)`;
+      document.getElementById("mapBody").innerHTML = rows.slice(0, 500).map(({ cw, m, sc, tc }) => {
+        const pClass = m.provenance === "nist_olir_official" ? "b-olir" : "b-author";
+        const pLabel = m.provenance === "nist_olir_official" ? "NIST OLIR" : "Author judgement";
+        const ev = m.shared_evidence.length ? `<div class="evidence">Shared evidence: ${esc(m.shared_evidence.join("; "))}</div>` : "";
+        return `<tr>
+          <td><strong>${esc(m.source_id)}</strong><div class="muted">${esc(cw.source_framework)} · ${esc(sc.topic)}</div></td>
+          <td><strong>${esc(m.target_id)}</strong><div class="muted">${esc(cw.target_framework)} · ${esc(tc.topic)}</div></td>
+          <td><span class="badge b-rel">${esc(m.relationship)}</span><div class="muted">${esc(m.confidence)}</div></td>
+          <td><span class="badge ${pClass}">${pLabel}</span></td>
+          <td>${esc(m.rationale)}${ev}</td>
+        </tr>`;
+      }).join("");
+    }
+    init();
+  </script>
+</body>
+</html>

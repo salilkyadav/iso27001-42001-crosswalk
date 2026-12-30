@@ -1,0 +1,240 @@
+framework: ISO/IEC 42001:2023 Annex A
+framework_id: iso42001_2023
+version: "2023"
+published_year: 2023
+source_url: https://www.iso.org/standard/81230.html
+copyright_notice: ISO/IEC 42001:2023 is copyrighted by ISO/IEC. This catalog
+  contains only public control identifiers (A.2.2–A.10.4) paired with original
+  practitioner-written topic labels and paraphrased summaries. It does not
+  reproduce ISO control titles or text. Users must obtain their own licensed
+  copy of ISO/IEC 42001:2023.
+license: CC-BY-4.0
+controls:
+  - id: A.2.2
+    domain: AI Policies
+    topic: Foundational AI governance policy
+    summary: Establish and publish an organizational policy articulating principles
+      and rules for AI development and use.
+    text_origin: original_paraphrase
+  - id: A.2.3
+    domain: AI Policies
+    topic: Cross-policy alignment
+    summary: Harmonize AI governance rules with existing enterprise policies such as
+      security, privacy, and risk.
+    text_origin: original_paraphrase
+  - id: A.2.4
+    domain: AI Policies
+    topic: Periodic AI policy refresh
+    summary: Review and update the AI policy at scheduled intervals or when
+      regulations, technology, or risks shift.
+    text_origin: original_paraphrase
+  - id: A.3.2
+    domain: Internal Organization
+    topic: AI accountability and roles
+    summary: Define and assign clear responsibilities for overseeing AI governance,
+      risk, and lifecycle operations.
+    text_origin: original_paraphrase
+  - id: A.3.3
+    domain: Internal Organization
+    topic: AI concern escalation channel
+    summary: Establish a clear process for staff and stakeholders to flag ethical,
+      safety, or operational AI concerns.
+    text_origin: original_paraphrase
+  - id: A.4.2
+    domain: AI Resources
+    topic: AI resource inventory and records
+    summary: Identify and document all material resources required to build,
+      operate, and maintain AI systems.
+    text_origin: original_paraphrase
+  - id: A.4.3
+    domain: AI Resources
+    topic: AI training and operational data catalog
+    summary: Document datasets used for training, validation, testing, and
+      inference, including origin and constraints.
+    text_origin: original_paraphrase
+  - id: A.4.4
+    domain: AI Resources
+    topic: AI frameworks and tooling inventory
+    summary: Document machine learning frameworks, libraries, model registries, and
+      supporting software tools.
+    text_origin: original_paraphrase
+  - id: A.4.5
+    domain: AI Resources
+    topic: Compute and infrastructure resources
+    summary: Document compute platforms, accelerators, cloud environments, and
+      runtime infrastructure hosting AI workloads.
+    text_origin: original_paraphrase
+  - id: A.4.6
+    domain: AI Resources
+    topic: Workforce AI competencies
+    summary: Document human expertise, domain specialists, and training needed to
+      responsibly build and oversee AI.
+    text_origin: original_paraphrase
+  - id: A.5.2
+    domain: AI Impact Assessment
+    topic: Structured impact assessment methodology
+    summary: Establish a repeatable process to evaluate potential harms and benefits
+      of AI systems before and during use.
+    text_origin: original_paraphrase
+  - id: A.5.3
+    domain: AI Impact Assessment
+    topic: Impact assessment record-keeping
+    summary: Document impact assessment inputs, findings, and mitigation decisions
+      and retain them for review.
+    text_origin: original_paraphrase
+  - id: A.5.4
+    domain: AI Impact Assessment
+    topic: Individual and group harm evaluation
+    summary: Assess how AI outputs may affect rights, safety, fairness, or
+      opportunities of individuals and communities.
+    text_origin: original_paraphrase
+  - id: A.5.5
+    domain: AI Impact Assessment
+    topic: Broader societal impact evaluation
+    summary: Evaluate systemic, environmental, economic, or democratic effects an AI
+      system could have on society.
+    text_origin: original_paraphrase
+  - id: A.6.1.2
+    domain: AI Life Cycle
+    topic: Responsible AI engineering objectives
+    summary: Define concrete trustworthiness and responsibility goals before
+      designing or acquiring an AI system.
+    text_origin: original_paraphrase
+  - id: A.6.1.3
+    domain: AI Life Cycle
+    topic: Responsible AI engineering workflows
+    summary: Establish repeatable design and engineering processes that
+      operationalize responsible AI objectives.
+    text_origin: original_paraphrase
+  - id: A.6.2.2
+    domain: AI Life Cycle
+    topic: AI functional and risk specifications
+    summary: Document detailed system requirements, intended purpose, boundaries,
+      and risk criteria.
+    text_origin: original_paraphrase
+  - id: A.6.2.3
+    domain: AI Life Cycle
+    topic: Design and build documentation
+    summary: Maintain records of model architecture, design trade-offs, training
+      configurations, and development decisions.
+    text_origin: original_paraphrase
+  - id: A.6.2.4
+    domain: AI Life Cycle
+    topic: Model verification and validation
+    summary: Define and execute testing, evaluation, verification, and validation
+      checks against quality and safety criteria.
+    text_origin: original_paraphrase
+  - id: A.6.2.5
+    domain: AI Life Cycle
+    topic: Controlled AI release and deployment
+    summary: Define deployment readiness gates, rollout plans, and approval criteria
+      before moving AI systems to production.
+    text_origin: original_paraphrase
+  - id: A.6.2.6
+    domain: AI Life Cycle
+    topic: Runtime AI monitoring and maintenance
+    summary: Monitor deployed AI systems for drift, performance degradation,
+      anomalies, and ongoing maintenance needs.
+    text_origin: original_paraphrase
+  - id: A.6.2.7
+    domain: AI Life Cycle
+    topic: User-facing technical documentation
+    summary: Provide clear technical documentation covering capabilities,
+      limitations, assumptions, and operating conditions.
+    text_origin: original_paraphrase
+  - id: A.6.2.8
+    domain: AI Life Cycle
+    topic: AI event and decision logging
+    summary: Enable automated recording of operational event logs across AI
+      lifecycle stages for traceability and audits.
+    text_origin: original_paraphrase
+  - id: A.7.2
+    domain: Data for AI
+    topic: Data lifecycle governance for AI
+    summary: Define processes governing selection, handling, and governance of data
+      used to build and improve AI systems.
+    text_origin: original_paraphrase
+  - id: A.7.3
+    domain: Data for AI
+    topic: Responsible data sourcing
+    summary: Document criteria and legal/ethical checks for collecting or licensing
+      datasets for AI workloads.
+    text_origin: original_paraphrase
+  - id: A.7.4
+    domain: Data for AI
+    topic: AI dataset quality standards
+    summary: Define and verify data accuracy, completeness, representativeness, and
+      bias checks for AI datasets.
+    text_origin: original_paraphrase
+  - id: A.7.5
+    domain: Data for AI
+    topic: Dataset lineage and provenance
+    summary: Record end-to-end origin, transformations, and custody history of
+      datasets across the AI lifecycle.
+    text_origin: original_paraphrase
+  - id: A.7.6
+    domain: Data for AI
+    topic: Data preparation and feature engineering
+    summary: Document cleaning, labeling, splitting, and preprocessing steps applied
+      to prepare data for modeling.
+    text_origin: original_paraphrase
+  - id: A.8.2
+    domain: Stakeholder Information
+    topic: Transparency notices for AI users
+    summary: Provide affected users and stakeholders with accessible information
+      about AI system purpose and limitations.
+    text_origin: original_paraphrase
+  - id: A.8.3
+    domain: Stakeholder Information
+    topic: External adverse-impact reporting channel
+    summary: Provide mechanisms for external stakeholders and users to report
+      unexpected harms or AI malfunctions.
+    text_origin: original_paraphrase
+  - id: A.8.4
+    domain: Stakeholder Information
+    topic: AI incident communication
+    summary: Establish plans to notify relevant stakeholders and authorities when
+      significant AI incidents occur.
+    text_origin: original_paraphrase
+  - id: A.8.5
+    domain: Stakeholder Information
+    topic: Mandatory regulatory disclosures
+    summary: Identify and fulfill legal or statutory obligations to disclose AI
+      system details to regulators or the public.
+    text_origin: original_paraphrase
+  - id: A.9.2
+    domain: Use of AI
+    topic: Responsible AI usage processes
+    summary: Establish operational workflows ensuring deployed AI systems are
+      operated safely and responsibly.
+    text_origin: original_paraphrase
+  - id: A.9.3
+    domain: Use of AI
+    topic: Alignment with intended purpose
+    summary: Verify that AI systems are used only within their documented intended
+      scope and approved operating boundaries.
+    text_origin: original_paraphrase
+  - id: A.9.4
+    domain: Use of AI
+    topic: Human oversight and usage boundaries
+    summary: Define human-in-the-loop oversight, operator competencies, and clear
+      rules for intended AI operation.
+    text_origin: original_paraphrase
+  - id: A.10.2
+    domain: Third-Party & Customers
+    topic: Shared AI responsibility allocation
+    summary: Clarify and document how AI governance and risk duties are divided
+      across developers, deployers, and partners.
+    text_origin: original_paraphrase
+  - id: A.10.3
+    domain: Third-Party & Customers
+    topic: AI supplier and model-provider oversight
+    summary: Establish controls to vet and monitor third-party AI vendors,
+      pre-trained models, and data providers.
+    text_origin: original_paraphrase
+  - id: A.10.4
+    domain: Third-Party & Customers
+    topic: Customer AI expectations and support
+    summary: Understand customer needs, communicate system boundaries, and support
+      responsible customer use of AI.
+    text_origin: original_paraphrase

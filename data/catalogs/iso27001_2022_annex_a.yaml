@@ -1,0 +1,570 @@
+framework: ISO/IEC 27001:2022 Annex A
+framework_id: iso27001_2022
+version: "2022"
+published_year: 2022
+source_url: https://www.iso.org/standard/27001
+copyright_notice: ISO/IEC 27001:2022 is copyrighted by ISO/IEC. This catalog
+  contains only public control identifiers (A.5.1–A.8.34) paired with original
+  practitioner-written topic labels and paraphrased summaries. It does not
+  reproduce ISO control titles or text. Users must obtain their own licensed
+  copy of ISO/IEC 27001:2022.
+license: CC-BY-4.0
+controls:
+  - id: A.5.1
+    domain: Organizational
+    topic: Security governance policies
+    summary: Establish, approve, publish, and periodically review enterprise
+      security policies and topic-specific standards.
+    text_origin: original_paraphrase
+  - id: A.5.2
+    domain: Organizational
+    topic: Security accountability and roles
+    summary: Assign and communicate clear ownership for security duties across
+      leadership and operational teams.
+    text_origin: original_paraphrase
+  - id: A.5.3
+    domain: Organizational
+    topic: Separation of conflicting duties
+    summary: Divide sensitive operational and approval tasks so no single person can
+      execute and conceal misuse.
+    text_origin: original_paraphrase
+  - id: A.5.4
+    domain: Organizational
+    topic: Leadership enforcement duties
+    summary: Ensure managers actively require personnel to follow established
+      security policies and procedures.
+    text_origin: original_paraphrase
+  - id: A.5.5
+    domain: Organizational
+    topic: Liaison with regulators and law enforcement
+    summary: Maintain current contact channels with relevant supervisory bodies,
+      regulators, and law enforcement.
+    text_origin: original_paraphrase
+  - id: A.5.6
+    domain: Organizational
+    topic: Engagement with security communities
+    summary: Participate in industry security forums, CERTs, or specialist groups to
+      track emerging practices.
+    text_origin: original_paraphrase
+  - id: A.5.7
+    domain: Organizational
+    topic: Actionable threat intelligence
+    summary: Gather, evaluate, and apply intelligence on relevant threat actors and
+      attack techniques to guide defenses.
+    text_origin: original_paraphrase
+  - id: A.5.8
+    domain: Organizational
+    topic: Security embedded in project delivery
+    summary: Integrate security risk checkpoints and requirements into every project
+      lifecycle stage.
+    text_origin: original_paraphrase
+  - id: A.5.9
+    domain: Organizational
+    topic: Asset and information register
+    summary: Maintain an up-to-date register of information assets and supporting
+      systems with named owners.
+    text_origin: original_paraphrase
+  - id: A.5.10
+    domain: Organizational
+    topic: Permitted use of organizational assets
+    summary: Define and enforce rules for acceptable handling and usage of
+      information and IT resources.
+    text_origin: original_paraphrase
+  - id: A.5.11
+    domain: Organizational
+    topic: Asset recovery on departure
+    summary: Ensure staff and third parties return all organizational equipment and
+      records when engagements end.
+    text_origin: original_paraphrase
+  - id: A.5.12
+    domain: Organizational
+    topic: Information sensitivity classification
+    summary: Categorize data by business sensitivity, legal obligations, and
+      criticality to guide handling.
+    text_origin: original_paraphrase
+  - id: A.5.13
+    domain: Organizational
+    topic: Data marking and labeling
+    summary: Apply consistent visual or metadata labels to information assets
+      matching their sensitivity tier.
+    text_origin: original_paraphrase
+  - id: A.5.14
+    domain: Organizational
+    topic: Controlled information exchange
+    summary: Establish technical and procedural safeguards for transferring data
+      internally and with external parties.
+    text_origin: original_paraphrase
+  - id: A.5.15
+    domain: Organizational
+    topic: Logical and physical access governance
+    summary: Set business-driven rules governing who may access systems, data, and
+      facilities based on least privilege.
+    text_origin: original_paraphrase
+  - id: A.5.16
+    domain: Organizational
+    topic: User and service identity lifecycle
+    summary: Manage creation, modification, verification, and retirement of human
+      and machine identities.
+    text_origin: original_paraphrase
+  - id: A.5.17
+    domain: Organizational
+    topic: Credential and secret handling
+    summary: Govern issuance, protection, rotation, and user responsibilities for
+      passwords, keys, and tokens.
+    text_origin: original_paraphrase
+  - id: A.5.18
+    domain: Organizational
+    topic: Access provisioning and periodic review
+    summary: Grant, adjust, review, and revoke access entitlements promptly
+      according to role changes.
+    text_origin: original_paraphrase
+  - id: A.5.19
+    domain: Organizational
+    topic: Third-party vendor risk management
+    summary: Assess and mitigate security risks arising from external suppliers
+      delivering products or services.
+    text_origin: original_paraphrase
+  - id: A.5.20
+    domain: Organizational
+    topic: Security clauses in vendor contracts
+    summary: Embed measurable security obligations, notification duties, and audit
+      rights into supplier agreements.
+    text_origin: original_paraphrase
+  - id: A.5.21
+    domain: Organizational
+    topic: ICT supply chain risk controls
+    summary: Manage security risks across software, hardware, and sub-tier ICT
+      delivery chains.
+    text_origin: original_paraphrase
+  - id: A.5.22
+    domain: Organizational
+    topic: Ongoing vendor performance oversight
+    summary: Continuously monitor, review, and manage changes in supplier security
+      posture and service delivery.
+    text_origin: original_paraphrase
+  - id: A.5.23
+    domain: Organizational
+    topic: Cloud service security governance
+    summary: Apply structured security controls across cloud acquisition,
+      configuration, usage, and exit.
+    text_origin: original_paraphrase
+  - id: A.5.24
+    domain: Organizational
+    topic: Incident response readiness
+    summary: Define incident response roles, playbooks, and escalation workflows
+      before security events occur.
+    text_origin: original_paraphrase
+  - id: A.5.25
+    domain: Organizational
+    topic: Triage of security events
+    summary: Evaluate reported anomalies and alerts to decide whether they
+      constitute formal security incidents.
+    text_origin: original_paraphrase
+  - id: A.5.26
+    domain: Organizational
+    topic: Structured incident handling
+    summary: Execute documented containment, eradication, and recovery procedures
+      when incidents occur.
+    text_origin: original_paraphrase
+  - id: A.5.27
+    domain: Organizational
+    topic: Post-incident improvement
+    summary: Analyze resolved security incidents to strengthen controls and prevent
+      recurrence.
+    text_origin: original_paraphrase
+  - id: A.5.28
+    domain: Organizational
+    topic: Forensic evidence preservation
+    summary: Define procedures for collecting, preserving, and maintaining chain of
+      custody for digital evidence.
+    text_origin: original_paraphrase
+  - id: A.5.29
+    domain: Organizational
+    topic: Security continuity during disruption
+    summary: Plan how security controls remain effective when operations run under
+      contingency or crisis modes.
+    text_origin: original_paraphrase
+  - id: A.5.30
+    domain: Organizational
+    topic: Technology resilience for continuity
+    summary: Design, implement, and test ICT recovery capabilities to meet business
+      continuity objectives.
+    text_origin: original_paraphrase
+  - id: A.5.31
+    domain: Organizational
+    topic: Legal and contractual obligation tracking
+    summary: Identify, document, and keep current all statutory, regulatory, and
+      contractual security duties.
+    text_origin: original_paraphrase
+  - id: A.5.32
+    domain: Organizational
+    topic: Intellectual property compliance
+    summary: Implement safeguards to respect software licenses, copyrights, and
+      proprietary intellectual property.
+    text_origin: original_paraphrase
+  - id: A.5.33
+    domain: Organizational
+    topic: Integrity and retention of records
+    summary: Protect business and compliance records against loss, tampering, or
+      unauthorized disclosure.
+    text_origin: original_paraphrase
+  - id: A.5.34
+    domain: Organizational
+    topic: Personal data and privacy protection
+    summary: Enforce controls to safeguard personal data in line with applicable
+      privacy laws and obligations.
+    text_origin: original_paraphrase
+  - id: A.5.35
+    domain: Organizational
+    topic: Independent security assurance reviews
+    summary: Conduct objective, independent assessments of the security program at
+      planned intervals or major changes.
+    text_origin: original_paraphrase
+  - id: A.5.36
+    domain: Organizational
+    topic: Internal compliance verification
+    summary: Regularly verify that operational teams adhere to internal security
+      policies and technical standards.
+    text_origin: original_paraphrase
+  - id: A.5.37
+    domain: Organizational
+    topic: Standardized operating procedures
+    summary: Document, maintain, and make accessible operational runbooks for
+      critical IT and security systems.
+    text_origin: original_paraphrase
+  - id: A.6.1
+    domain: People
+    topic: Pre-employment background vetting
+    summary: Perform proportionate background checks on candidates prior to granting
+      access, respecting local law.
+    text_origin: original_paraphrase
+  - id: A.6.2
+    domain: People
+    topic: Security obligations in employment terms
+    summary: State personnel security and confidentiality responsibilities clearly
+      in employment or contractor contracts.
+    text_origin: original_paraphrase
+  - id: A.6.3
+    domain: People
+    topic: Security awareness and role training
+    summary: Deliver regular security awareness updates and role-specific training
+      to staff and contractors.
+    text_origin: original_paraphrase
+  - id: A.6.4
+    domain: People
+    topic: Consequences for policy breaches
+    summary: Maintain and communicate a formal disciplinary process for intentional
+      or repeated security violations.
+    text_origin: original_paraphrase
+  - id: A.6.5
+    domain: People
+    topic: Post-departure confidentiality duties
+    summary: Define and enforce security obligations that remain binding after role
+      changes or termination.
+    text_origin: original_paraphrase
+  - id: A.6.6
+    domain: People
+    topic: Non-disclosure agreements
+    summary: Identify, document, and periodically review confidentiality agreements
+      protecting sensitive information.
+    text_origin: original_paraphrase
+  - id: A.6.7
+    domain: People
+    topic: Secure remote and hybrid work
+    summary: Apply technical and procedural safeguards for information accessed or
+      processed outside corporate sites.
+    text_origin: original_paraphrase
+  - id: A.6.8
+    domain: People
+    topic: Workforce security event reporting
+    summary: Provide simple, timely channels for personnel to report suspected
+      security weaknesses or events.
+    text_origin: original_paraphrase
+  - id: A.7.1
+    domain: Physical
+    topic: Facility perimeter defenses
+    summary: Establish physical barriers and security perimeters around areas
+      housing sensitive assets.
+    text_origin: original_paraphrase
+  - id: A.7.2
+    domain: Physical
+    topic: Controlled facility entry
+    summary: Restrict entry to secure rooms and buildings to authorized personnel
+      using verifiable entry controls.
+    text_origin: original_paraphrase
+  - id: A.7.3
+    domain: Physical
+    topic: Protection of workrooms and offices
+    summary: Design and secure offices, server rooms, and sensitive workspaces
+      against unauthorized access.
+    text_origin: original_paraphrase
+  - id: A.7.4
+    domain: Physical
+    topic: Physical intrusion monitoring
+    summary: Continuously monitor premises for unauthorized physical access via
+      surveillance, alarms, or guards.
+    text_origin: original_paraphrase
+  - id: A.7.5
+    domain: Physical
+    topic: Environmental hazard resilience
+    summary: Protect facilities against natural and man-made threats such as fire,
+      flood, or severe weather.
+    text_origin: original_paraphrase
+  - id: A.7.6
+    domain: Physical
+    topic: Rules for restricted areas
+    summary: Enforce operational protocols for working inside high-security physical
+      zones.
+    text_origin: original_paraphrase
+  - id: A.7.7
+    domain: Physical
+    topic: Unattended workspace hygiene
+    summary: Require clear desks and locked screens so sensitive papers and displays
+      are not left exposed.
+    text_origin: original_paraphrase
+  - id: A.7.8
+    domain: Physical
+    topic: Safe hardware placement
+    summary: Site and shield critical equipment to reduce environmental hazards and
+      unauthorized viewing or tampering.
+    text_origin: original_paraphrase
+  - id: A.7.9
+    domain: Physical
+    topic: Off-premises equipment security
+    summary: Protect portable devices and hardware taken outside organizational
+      premises against theft or exposure.
+    text_origin: original_paraphrase
+  - id: A.7.10
+    domain: Physical
+    topic: Removable and storage media lifecycle
+    summary: Control handling, transport, reuse, and destruction of physical storage
+      media containing sensitive data.
+    text_origin: original_paraphrase
+  - id: A.7.11
+    domain: Physical
+    topic: Utility and power continuity
+    summary: Safeguard equipment from outages or fluctuations in power, cooling, and
+      supporting utilities.
+    text_origin: original_paraphrase
+  - id: A.7.12
+    domain: Physical
+    topic: Physical cabling protection
+    summary: Protect power and network cables from interception, interference, or
+      accidental physical damage.
+    text_origin: original_paraphrase
+  - id: A.7.13
+    domain: Physical
+    topic: Hardware upkeep and servicing
+    summary: Maintain equipment on schedule using authorized technicians to preserve
+      availability and integrity.
+    text_origin: original_paraphrase
+  - id: A.7.14
+    domain: Physical
+    topic: Sanitization before hardware disposal
+    summary: Verify that sensitive data and licensed software are securely wiped or
+      destroyed before asset disposal.
+    text_origin: original_paraphrase
+  - id: A.8.1
+    domain: Technological
+    topic: Endpoint device protection
+    summary: Secure laptops, mobiles, and workstations against unauthorized access,
+      loss, or compromise.
+    text_origin: original_paraphrase
+  - id: A.8.2
+    domain: Technological
+    topic: Elevated privilege controls
+    summary: Strictly restrict, approve, monitor, and minimize administrative and
+      high-privilege system access.
+    text_origin: original_paraphrase
+  - id: A.8.3
+    domain: Technological
+    topic: Enforced data access boundaries
+    summary: Implement technical controls restricting access to files, databases,
+      and applications per policy.
+    text_origin: original_paraphrase
+  - id: A.8.4
+    domain: Technological
+    topic: Source code repository protection
+    summary: Restrict read and write access to source code, build artifacts, and
+      developer tooling.
+    text_origin: original_paraphrase
+  - id: A.8.5
+    domain: Technological
+    topic: Strong authentication mechanisms
+    summary: Deploy robust authentication technologies such as MFA aligned to system
+      risk and access rules.
+    text_origin: original_paraphrase
+  - id: A.8.6
+    domain: Technological
+    topic: Resource capacity forecasting
+    summary: Monitor and forecast compute, storage, and network utilization to
+      prevent exhaustion.
+    text_origin: original_paraphrase
+  - id: A.8.7
+    domain: Technological
+    topic: Anti-malware defenses
+    summary: Combine automated malware detection, prevention controls, and user
+      vigilance across endpoints and servers.
+    text_origin: original_paraphrase
+  - id: A.8.8
+    domain: Technological
+    topic: Vulnerability scanning and remediation
+    summary: Track software vulnerabilities, assess exposure, and apply timely
+      patches or compensating mitigations.
+    text_origin: original_paraphrase
+  - id: A.8.9
+    domain: Technological
+    topic: Hardened configuration management
+    summary: Define, enforce, monitor, and review secure baseline configurations
+      across infrastructure and software.
+    text_origin: original_paraphrase
+  - id: A.8.10
+    domain: Technological
+    topic: Timely data erasure
+    summary: Delete information from systems and media once retention periods expire
+      or data is no longer needed.
+    text_origin: original_paraphrase
+  - id: A.8.11
+    domain: Technological
+    topic: Data masking and obfuscation
+    summary: Apply anonymization, pseudonymization, or masking to reduce exposure of
+      sensitive fields.
+    text_origin: original_paraphrase
+  - id: A.8.12
+    domain: Technological
+    topic: Data exfiltration prevention
+    summary: Deploy monitoring and technical barriers to detect and block
+      unauthorized outflow of sensitive data.
+    text_origin: original_paraphrase
+  - id: A.8.13
+    domain: Technological
+    topic: Resilient backup copies
+    summary: Maintain regular, protected, and periodically tested backup copies of
+      critical data and configurations.
+    text_origin: original_paraphrase
+  - id: A.8.14
+    domain: Technological
+    topic: Fault-tolerant system redundancy
+    summary: Architect critical processing components with redundancy to satisfy
+      availability commitments.
+    text_origin: original_paraphrase
+  - id: A.8.15
+    domain: Technological
+    topic: Audit log generation and retention
+    summary: Generate, safeguard, retain, and analyze security-relevant event logs
+      across systems and applications.
+    text_origin: original_paraphrase
+  - id: A.8.16
+    domain: Technological
+    topic: Continuous anomalous activity monitoring
+    summary: Monitor networks, endpoints, and applications for suspicious behavior
+      and trigger timely investigation.
+    text_origin: original_paraphrase
+  - id: A.8.17
+    domain: Technological
+    topic: Synchronized system time
+    summary: Synchronize clocks across all systems to trusted time sources to
+      preserve log correlation and forensics.
+    text_origin: original_paraphrase
+  - id: A.8.18
+    domain: Technological
+    topic: Control of powerful admin utilities
+    summary: Restrict and audit use of system utilities capable of bypassing
+      standard application or OS controls.
+    text_origin: original_paraphrase
+  - id: A.8.19
+    domain: Technological
+    topic: Controlled production software installation
+    summary: Enforce approval and technical restrictions on installing software on
+      operational systems.
+    text_origin: original_paraphrase
+  - id: A.8.20
+    domain: Technological
+    topic: Network infrastructure defense
+    summary: Protect, manage, and harden network devices and communications to
+      shield hosted systems and data.
+    text_origin: original_paraphrase
+  - id: A.8.21
+    domain: Technological
+    topic: Network service security requirements
+    summary: Define, implement, and monitor security attributes and SLAs for
+      internal and external network services.
+    text_origin: original_paraphrase
+  - id: A.8.22
+    domain: Technological
+    topic: Network segmentation
+    summary: Separate networks into isolated zones by trust level, function, or user
+      group to contain lateral movement.
+    text_origin: original_paraphrase
+  - id: A.8.23
+    domain: Technological
+    topic: Outbound web content filtering
+    summary: Filter access to malicious or unauthorized external websites to curb
+      malware and data leakage.
+    text_origin: original_paraphrase
+  - id: A.8.24
+    domain: Technological
+    topic: Cryptographic standards and key lifecycle
+    summary: Define rules for strong encryption algorithms and full lifecycle
+      management of cryptographic keys.
+    text_origin: original_paraphrase
+  - id: A.8.25
+    domain: Technological
+    topic: Secure software development lifecycle
+    summary: Establish security gates and engineering practices across design,
+      build, test, and maintenance.
+    text_origin: original_paraphrase
+  - id: A.8.26
+    domain: Technological
+    topic: Application security requirements
+    summary: Specify security requirements up front when building or procuring
+      software applications.
+    text_origin: original_paraphrase
+  - id: A.8.27
+    domain: Technological
+    topic: Security-by-design architecture
+    summary: Apply documented secure engineering principles across all system and
+      application architectures.
+    text_origin: original_paraphrase
+  - id: A.8.28
+    domain: Technological
+    topic: Secure coding standards
+    summary: Adopt secure coding guidelines and static/peer review practices to
+      prevent common code flaws.
+    text_origin: original_paraphrase
+  - id: A.8.29
+    domain: Technological
+    topic: Pre-release security testing
+    summary: Define and run security tests such as SAST, DAST, or penetration tests
+      before releasing changes.
+    text_origin: original_paraphrase
+  - id: A.8.30
+    domain: Technological
+    topic: Oversight of outsourced engineering
+    summary: Direct, monitor, and verify security quality in externally developed
+      software and systems.
+    text_origin: original_paraphrase
+  - id: A.8.31
+    domain: Technological
+    topic: Environment isolation
+    summary: Separate development, testing, and production environments to protect
+      live systems and data.
+    text_origin: original_paraphrase
+  - id: A.8.32
+    domain: Technological
+    topic: Formal change control
+    summary: Subject infrastructure and application changes to structured impact
+      assessment, approval, and rollback.
+    text_origin: original_paraphrase
+  - id: A.8.33
+    domain: Technological
+    topic: Protection of test datasets
+    summary: Carefully select, sanitize, and protect data used in non-production
+      testing environments.
+    text_origin: original_paraphrase
+  - id: A.8.34
+    domain: Technological
+    topic: Safeguards during live audit testing
+    summary: Plan and agree technical audit tests on production systems to avoid
+      disruption or unauthorized exposure.
+    text_origin: original_paraphrase

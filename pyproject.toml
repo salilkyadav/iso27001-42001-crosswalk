@@ -1,0 +1,55 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "iso27001-42001-crosswalk"
+version = "0.1.0"
+description = "Open crosswalk and CLI mapping ISO/IEC 27001:2022 Annex A, ISO/IEC 42001:2023 Annex A, NIST CSF 2.0, and NIST AI RMF 1.0."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+authors = [
+    { name = "Salil Kumar Yadav" }
+]
+requires-python = ">=3.10"
+keywords = ["iso27001", "iso42001", "nist-csf", "nist-ai-rmf", "grc", "compliance", "crosswalk", "oscal", "ai-governance"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Intended Audience :: Legal Industry",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+]
+dependencies = [
+    "PyYAML>=6.0",
+    "jsonschema>=4.20",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+isomap = "isomap.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/salilkyadav/iso27001-42001-crosswalk"
+Repository = "https://github.com/salilkyadav/iso27001-42001-crosswalk"
+Issues = "https://github.com/salilkyadav/iso27001-42001-crosswalk/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/isomap"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"data" = "isomap/_bundled_data"
+"schemas" = "isomap/_bundled_schemas"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

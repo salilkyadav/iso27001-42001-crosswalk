@@ -1,0 +1,740 @@
+framework: NIST Cybersecurity Framework (CSF) 2.0
+framework_id: nist_csf_2_0
+version: "2.0"
+published_year: 2024
+source_url: https://www.nist.gov/cyberframework
+copyright_notice: NIST Cybersecurity Framework (CSF) 2.0 is a work of the U.S.
+  Government and is not subject to copyright protection in the United States (17
+  U.S.C. § 105). Subcategory text is sourced from the official NIST CSF 2.0
+  Reference Tool.
+license: Public Domain (U.S. Government Work); compilation CC-BY-4.0
+controls:
+  - id: GV.OC-01
+    domain: GOVERN (GV)
+    category: GV.OC
+    topic: GV.OC outcome
+    summary: The organizational mission is understood and informs cybersecurity risk
+      management
+    text_origin: public_domain_official
+  - id: GV.OC-02
+    domain: GOVERN (GV)
+    category: GV.OC
+    topic: GV.OC outcome
+    summary: Internal and external stakeholders are understood, and their needs and
+      expectations regarding cybersecurity risk management are understood and
+      considered
+    text_origin: public_domain_official
+  - id: GV.OC-03
+    domain: GOVERN (GV)
+    category: GV.OC
+    topic: GV.OC outcome
+    summary: Legal, regulatory, and contractual requirements regarding cybersecurity
+      - including privacy and civil liberties obligations - are understood and
+      managed
+    text_origin: public_domain_official
+  - id: GV.OC-04
+    domain: GOVERN (GV)
+    category: GV.OC
+    topic: GV.OC outcome
+    summary: Critical objectives, capabilities, and services that external
+      stakeholders depend on or expect from the organization are understood and
+      communicated
+    text_origin: public_domain_official
+  - id: GV.OC-05
+    domain: GOVERN (GV)
+    category: GV.OC
+    topic: GV.OC outcome
+    summary: Outcomes, capabilities, and services that the organization depends on
+      are understood and communicated
+    text_origin: public_domain_official
+  - id: GV.RM-01
+    domain: GOVERN (GV)
+    category: GV.RM
+    topic: GV.RM outcome
+    summary: Risk management objectives are established and agreed to by
+      organizational stakeholders
+    text_origin: public_domain_official
+  - id: GV.RM-02
+    domain: GOVERN (GV)
+    category: GV.RM
+    topic: GV.RM outcome
+    summary: Risk appetite and risk tolerance statements are established,
+      communicated, and maintained
+    text_origin: public_domain_official
+  - id: GV.RM-03
+    domain: GOVERN (GV)
+    category: GV.RM
+    topic: GV.RM outcome
+    summary: Cybersecurity risk management activities and outcomes are included in
+      enterprise risk management processes
+    text_origin: public_domain_official
+  - id: GV.RM-04
+    domain: GOVERN (GV)
+    category: GV.RM
+    topic: GV.RM outcome
+    summary: Strategic direction that describes appropriate risk response options is
+      established and communicated
+    text_origin: public_domain_official
+  - id: GV.RM-05
+    domain: GOVERN (GV)
+    category: GV.RM
+    topic: GV.RM outcome
+    summary: Lines of communication across the organization are established for
+      cybersecurity risks, including risks from suppliers and other third
+      parties
+    text_origin: public_domain_official
+  - id: GV.RM-06
+    domain: GOVERN (GV)
+    category: GV.RM
+    topic: GV.RM outcome
+    summary: A standardized method for calculating, documenting, categorizing, and
+      prioritizing cybersecurity risks is established and communicated
+    text_origin: public_domain_official
+  - id: GV.RM-07
+    domain: GOVERN (GV)
+    category: GV.RM
+    topic: GV.RM outcome
+    summary: Strategic opportunities (i.e., positive risks) are characterized and
+      are included in organizational cybersecurity risk discussions
+    text_origin: public_domain_official
+  - id: GV.RR-01
+    domain: GOVERN (GV)
+    category: GV.RR
+    topic: GV.RR outcome
+    summary: Organizational leadership is responsible and accountable for
+      cybersecurity risk and fosters a culture that is risk-aware, ethical, and
+      continually improving
+    text_origin: public_domain_official
+  - id: GV.RR-02
+    domain: GOVERN (GV)
+    category: GV.RR
+    topic: GV.RR outcome
+    summary: Roles, responsibilities, and authorities related to cybersecurity risk
+      management are established, communicated, understood, and enforced
+    text_origin: public_domain_official
+  - id: GV.RR-03
+    domain: GOVERN (GV)
+    category: GV.RR
+    topic: GV.RR outcome
+    summary: Adequate resources are allocated commensurate with the cybersecurity
+      risk strategy, roles, responsibilities, and policies
+    text_origin: public_domain_official
+  - id: GV.RR-04
+    domain: GOVERN (GV)
+    category: GV.RR
+    topic: GV.RR outcome
+    summary: Cybersecurity is included in human resources practices
+    text_origin: public_domain_official
+  - id: GV.PO-01
+    domain: GOVERN (GV)
+    category: GV.PO
+    topic: GV.PO outcome
+    summary: Policy for managing cybersecurity risks is established based on
+      organizational context, cybersecurity strategy, and priorities and is
+      communicated and enforced
+    text_origin: public_domain_official
+  - id: GV.PO-02
+    domain: GOVERN (GV)
+    category: GV.PO
+    topic: GV.PO outcome
+    summary: Policy for managing cybersecurity risks is reviewed, updated,
+      communicated, and enforced to reflect changes in requirements, threats,
+      technology, and organizational mission
+    text_origin: public_domain_official
+  - id: GV.OV-01
+    domain: GOVERN (GV)
+    category: GV.OV
+    topic: GV.OV outcome
+    summary: Cybersecurity risk management strategy outcomes are reviewed to inform
+      and adjust strategy and direction
+    text_origin: public_domain_official
+  - id: GV.OV-02
+    domain: GOVERN (GV)
+    category: GV.OV
+    topic: GV.OV outcome
+    summary: The cybersecurity risk management strategy is reviewed and adjusted to
+      ensure coverage of organizational requirements and risks
+    text_origin: public_domain_official
+  - id: GV.OV-03
+    domain: GOVERN (GV)
+    category: GV.OV
+    topic: GV.OV outcome
+    summary: Organizational cybersecurity risk management performance is evaluated
+      and reviewed for adjustments needed
+    text_origin: public_domain_official
+  - id: GV.SC-01
+    domain: GOVERN (GV)
+    category: GV.SC
+    topic: GV.SC outcome
+    summary: A cybersecurity supply chain risk management program, strategy,
+      objectives, policies, and processes are established and agreed to by
+      organizational stakeholders
+    text_origin: public_domain_official
+  - id: GV.SC-02
+    domain: GOVERN (GV)
+    category: GV.SC
+    topic: GV.SC outcome
+    summary: Cybersecurity roles and responsibilities for suppliers, customers, and
+      partners are established, communicated, and coordinated internally and
+      externally
+    text_origin: public_domain_official
+  - id: GV.SC-03
+    domain: GOVERN (GV)
+    category: GV.SC
+    topic: GV.SC outcome
+    summary: Cybersecurity supply chain risk management is integrated into
+      cybersecurity and enterprise risk management, risk assessment, and
+      improvement processes
+    text_origin: public_domain_official
+  - id: GV.SC-04
+    domain: GOVERN (GV)
+    category: GV.SC
+    topic: GV.SC outcome
+    summary: Suppliers are known and prioritized by criticality
+    text_origin: public_domain_official
+  - id: GV.SC-05
+    domain: GOVERN (GV)
+    category: GV.SC
+    topic: GV.SC outcome
+    summary: Requirements to address cybersecurity risks in supply chains are
+      established, prioritized, and integrated into contracts and other types of
+      agreements with suppliers and other relevant third parties
+    text_origin: public_domain_official
+  - id: GV.SC-06
+    domain: GOVERN (GV)
+    category: GV.SC
+    topic: GV.SC outcome
+    summary: Planning and due diligence are performed to reduce risks before
+      entering into formal supplier or other third-party relationships
+    text_origin: public_domain_official
+  - id: GV.SC-07
+    domain: GOVERN (GV)
+    category: GV.SC
+    topic: GV.SC outcome
+    summary: The risks posed by a supplier, their products and services, and other
+      third parties are understood, recorded, prioritized, assessed, responded
+      to, and monitored over the course of the relationship
+    text_origin: public_domain_official
+  - id: GV.SC-08
+    domain: GOVERN (GV)
+    category: GV.SC
+    topic: GV.SC outcome
+    summary: Relevant suppliers and other third parties are included in incident
+      planning, response, and recovery activities
+    text_origin: public_domain_official
+  - id: GV.SC-09
+    domain: GOVERN (GV)
+    category: GV.SC
+    topic: GV.SC outcome
+    summary: Supply chain security practices are integrated into cybersecurity and
+      enterprise risk management programs, and their performance is monitored
+      throughout the technology product and service life cycle
+    text_origin: public_domain_official
+  - id: GV.SC-10
+    domain: GOVERN (GV)
+    category: GV.SC
+    topic: GV.SC outcome
+    summary: Cybersecurity supply chain risk management plans include provisions for
+      activities that occur after the conclusion of a partnership or service
+      agreement
+    text_origin: public_domain_official
+  - id: ID.AM-01
+    domain: IDENTIFY (ID)
+    category: ID.AM
+    topic: ID.AM outcome
+    summary: Inventories of hardware managed by the organization are maintained
+    text_origin: public_domain_official
+  - id: ID.AM-02
+    domain: IDENTIFY (ID)
+    category: ID.AM
+    topic: ID.AM outcome
+    summary: Inventories of software, services, and systems managed by the
+      organization are maintained
+    text_origin: public_domain_official
+  - id: ID.AM-03
+    domain: IDENTIFY (ID)
+    category: ID.AM
+    topic: ID.AM outcome
+    summary: Representations of the organization's authorized network communication
+      and internal and external network data flows are maintained
+    text_origin: public_domain_official
+  - id: ID.AM-04
+    domain: IDENTIFY (ID)
+    category: ID.AM
+    topic: ID.AM outcome
+    summary: Inventories of services provided by suppliers are maintained
+    text_origin: public_domain_official
+  - id: ID.AM-05
+    domain: IDENTIFY (ID)
+    category: ID.AM
+    topic: ID.AM outcome
+    summary: Assets are prioritized based on classification, criticality, resources,
+      and impact on the mission
+    text_origin: public_domain_official
+  - id: ID.AM-07
+    domain: IDENTIFY (ID)
+    category: ID.AM
+    topic: ID.AM outcome
+    summary: Inventories of data and corresponding metadata for designated data
+      types are maintained
+    text_origin: public_domain_official
+  - id: ID.AM-08
+    domain: IDENTIFY (ID)
+    category: ID.AM
+    topic: ID.AM outcome
+    summary: Systems, hardware, software, services, and data are managed throughout
+      their life cycles
+    text_origin: public_domain_official
+  - id: ID.RA-01
+    domain: IDENTIFY (ID)
+    category: ID.RA
+    topic: ID.RA outcome
+    summary: Vulnerabilities in assets are identified, validated, and recorded
+    text_origin: public_domain_official
+  - id: ID.RA-02
+    domain: IDENTIFY (ID)
+    category: ID.RA
+    topic: ID.RA outcome
+    summary: Cyber threat intelligence is received from information sharing forums
+      and sources
+    text_origin: public_domain_official
+  - id: ID.RA-03
+    domain: IDENTIFY (ID)
+    category: ID.RA
+    topic: ID.RA outcome
+    summary: Internal and external threats to the organization are identified and
+      recorded
+    text_origin: public_domain_official
+  - id: ID.RA-04
+    domain: IDENTIFY (ID)
+    category: ID.RA
+    topic: ID.RA outcome
+    summary: Potential impacts and likelihoods of threats exploiting vulnerabilities
+      are identified and recorded
+    text_origin: public_domain_official
+  - id: ID.RA-05
+    domain: IDENTIFY (ID)
+    category: ID.RA
+    topic: ID.RA outcome
+    summary: Threats, vulnerabilities, likelihoods, and impacts are used to
+      understand inherent risk and inform risk response prioritization
+    text_origin: public_domain_official
+  - id: ID.RA-06
+    domain: IDENTIFY (ID)
+    category: ID.RA
+    topic: ID.RA outcome
+    summary: Risk responses are chosen, prioritized, planned, tracked, and communicated
+    text_origin: public_domain_official
+  - id: ID.RA-07
+    domain: IDENTIFY (ID)
+    category: ID.RA
+    topic: ID.RA outcome
+    summary: Changes and exceptions are managed, assessed for risk impact, recorded,
+      and tracked
+    text_origin: public_domain_official
+  - id: ID.RA-08
+    domain: IDENTIFY (ID)
+    category: ID.RA
+    topic: ID.RA outcome
+    summary: Processes for receiving, analyzing, and responding to vulnerability
+      disclosures are established
+    text_origin: public_domain_official
+  - id: ID.RA-09
+    domain: IDENTIFY (ID)
+    category: ID.RA
+    topic: ID.RA outcome
+    summary: The authenticity and integrity of hardware and software are assessed
+      prior to acquisition and use
+    text_origin: public_domain_official
+  - id: ID.RA-10
+    domain: IDENTIFY (ID)
+    category: ID.RA
+    topic: ID.RA outcome
+    summary: Critical suppliers are assessed prior to acquisition
+    text_origin: public_domain_official
+  - id: ID.IM-01
+    domain: IDENTIFY (ID)
+    category: ID.IM
+    topic: ID.IM outcome
+    summary: Improvements are identified from evaluations
+    text_origin: public_domain_official
+  - id: ID.IM-02
+    domain: IDENTIFY (ID)
+    category: ID.IM
+    topic: ID.IM outcome
+    summary: Improvements are identified from security tests and exercises,
+      including those done in coordination with suppliers and relevant third
+      parties
+    text_origin: public_domain_official
+  - id: ID.IM-03
+    domain: IDENTIFY (ID)
+    category: ID.IM
+    topic: ID.IM outcome
+    summary: Improvements are identified from execution of operational processes,
+      procedures, and activities
+    text_origin: public_domain_official
+  - id: ID.IM-04
+    domain: IDENTIFY (ID)
+    category: ID.IM
+    topic: ID.IM outcome
+    summary: Incident response plans and other cybersecurity plans that affect
+      operations are established, communicated, maintained, and improved
+    text_origin: public_domain_official
+  - id: PR.AA-01
+    domain: PROTECT (PR)
+    category: PR.AA
+    topic: PR.AA outcome
+    summary: Identities and credentials for authorized users, services, and hardware
+      are managed by the organization
+    text_origin: public_domain_official
+  - id: PR.AA-02
+    domain: PROTECT (PR)
+    category: PR.AA
+    topic: PR.AA outcome
+    summary: Identities are proofed and bound to credentials based on the context of
+      interactions
+    text_origin: public_domain_official
+  - id: PR.AA-03
+    domain: PROTECT (PR)
+    category: PR.AA
+    topic: PR.AA outcome
+    summary: Users, services, and hardware are authenticated
+    text_origin: public_domain_official
+  - id: PR.AA-04
+    domain: PROTECT (PR)
+    category: PR.AA
+    topic: PR.AA outcome
+    summary: Identity assertions are protected, conveyed, and verified
+    text_origin: public_domain_official
+  - id: PR.AA-05
+    domain: PROTECT (PR)
+    category: PR.AA
+    topic: PR.AA outcome
+    summary: Access permissions, entitlements, and authorizations are defined in a
+      policy, managed, enforced, and reviewed, and incorporate the principles of
+      least privilege and separation of duties
+    text_origin: public_domain_official
+  - id: PR.AA-06
+    domain: PROTECT (PR)
+    category: PR.AA
+    topic: PR.AA outcome
+    summary: Physical access to assets is managed, monitored, and enforced
+      commensurate with risk
+    text_origin: public_domain_official
+  - id: PR.AT-01
+    domain: PROTECT (PR)
+    category: PR.AT
+    topic: PR.AT outcome
+    summary: Personnel are provided with awareness and training so that they possess
+      the knowledge and skills to perform general tasks with cybersecurity risks
+      in mind
+    text_origin: public_domain_official
+  - id: PR.AT-02
+    domain: PROTECT (PR)
+    category: PR.AT
+    topic: PR.AT outcome
+    summary: Individuals in specialized roles are provided with awareness and
+      training so that they possess the knowledge and skills to perform relevant
+      tasks with cybersecurity risks in mind
+    text_origin: public_domain_official
+  - id: PR.DS-01
+    domain: PROTECT (PR)
+    category: PR.DS
+    topic: PR.DS outcome
+    summary: The confidentiality, integrity, and availability of data-at-rest are
+      protected
+    text_origin: public_domain_official
+  - id: PR.DS-02
+    domain: PROTECT (PR)
+    category: PR.DS
+    topic: PR.DS outcome
+    summary: The confidentiality, integrity, and availability of data-in-transit are
+      protected
+    text_origin: public_domain_official
+  - id: PR.DS-10
+    domain: PROTECT (PR)
+    category: PR.DS
+    topic: PR.DS outcome
+    summary: The confidentiality, integrity, and availability of data-in-use are
+      protected
+    text_origin: public_domain_official
+  - id: PR.DS-11
+    domain: PROTECT (PR)
+    category: PR.DS
+    topic: PR.DS outcome
+    summary: Backups of data are created, protected, maintained, and tested
+    text_origin: public_domain_official
+  - id: PR.PS-01
+    domain: PROTECT (PR)
+    category: PR.PS
+    topic: PR.PS outcome
+    summary: Configuration management practices are established and applied
+    text_origin: public_domain_official
+  - id: PR.PS-02
+    domain: PROTECT (PR)
+    category: PR.PS
+    topic: PR.PS outcome
+    summary: Software is maintained, replaced, and removed commensurate with risk
+    text_origin: public_domain_official
+  - id: PR.PS-03
+    domain: PROTECT (PR)
+    category: PR.PS
+    topic: PR.PS outcome
+    summary: Hardware is maintained, replaced, and removed commensurate with risk
+    text_origin: public_domain_official
+  - id: PR.PS-04
+    domain: PROTECT (PR)
+    category: PR.PS
+    topic: PR.PS outcome
+    summary: Log records are generated and made available for continuous monitoring
+    text_origin: public_domain_official
+  - id: PR.PS-05
+    domain: PROTECT (PR)
+    category: PR.PS
+    topic: PR.PS outcome
+    summary: Installation and execution of unauthorized software are prevented
+    text_origin: public_domain_official
+  - id: PR.PS-06
+    domain: PROTECT (PR)
+    category: PR.PS
+    topic: PR.PS outcome
+    summary: Secure software development practices are integrated, and their
+      performance is monitored throughout the software development life cycle
+    text_origin: public_domain_official
+  - id: PR.IR-01
+    domain: PROTECT (PR)
+    category: PR.IR
+    topic: PR.IR outcome
+    summary: Networks and environments are protected from unauthorized logical
+      access and usage
+    text_origin: public_domain_official
+  - id: PR.IR-02
+    domain: PROTECT (PR)
+    category: PR.IR
+    topic: PR.IR outcome
+    summary: The organization's technology assets are protected from environmental
+      threats
+    text_origin: public_domain_official
+  - id: PR.IR-03
+    domain: PROTECT (PR)
+    category: PR.IR
+    topic: PR.IR outcome
+    summary: Mechanisms are implemented to achieve resilience requirements in normal
+      and adverse situations
+    text_origin: public_domain_official
+  - id: PR.IR-04
+    domain: PROTECT (PR)
+    category: PR.IR
+    topic: PR.IR outcome
+    summary: Adequate resource capacity to ensure availability is maintained
+    text_origin: public_domain_official
+  - id: DE.CM-01
+    domain: DETECT (DE)
+    category: DE.CM
+    topic: DE.CM outcome
+    summary: Networks and network services are monitored to find potentially adverse
+      events
+    text_origin: public_domain_official
+  - id: DE.CM-02
+    domain: DETECT (DE)
+    category: DE.CM
+    topic: DE.CM outcome
+    summary: The physical environment is monitored to find potentially adverse events
+    text_origin: public_domain_official
+  - id: DE.CM-03
+    domain: DETECT (DE)
+    category: DE.CM
+    topic: DE.CM outcome
+    summary: Personnel activity and technology usage are monitored to find
+      potentially adverse events
+    text_origin: public_domain_official
+  - id: DE.CM-06
+    domain: DETECT (DE)
+    category: DE.CM
+    topic: DE.CM outcome
+    summary: External service provider activities and services are monitored to find
+      potentially adverse events
+    text_origin: public_domain_official
+  - id: DE.CM-09
+    domain: DETECT (DE)
+    category: DE.CM
+    topic: DE.CM outcome
+    summary: Computing hardware and software, runtime environments, and their data
+      are monitored to find potentially adverse events
+    text_origin: public_domain_official
+  - id: DE.AE-02
+    domain: DETECT (DE)
+    category: DE.AE
+    topic: DE.AE outcome
+    summary: Potentially adverse events are analyzed to better understand associated
+      activities
+    text_origin: public_domain_official
+  - id: DE.AE-03
+    domain: DETECT (DE)
+    category: DE.AE
+    topic: DE.AE outcome
+    summary: Information is correlated from multiple sources
+    text_origin: public_domain_official
+  - id: DE.AE-04
+    domain: DETECT (DE)
+    category: DE.AE
+    topic: DE.AE outcome
+    summary: The estimated impact and scope of adverse events are understood
+    text_origin: public_domain_official
+  - id: DE.AE-06
+    domain: DETECT (DE)
+    category: DE.AE
+    topic: DE.AE outcome
+    summary: Information on adverse events is provided to authorized staff and tools
+    text_origin: public_domain_official
+  - id: DE.AE-07
+    domain: DETECT (DE)
+    category: DE.AE
+    topic: DE.AE outcome
+    summary: Cyber threat intelligence and other contextual information are
+      integrated into the analysis
+    text_origin: public_domain_official
+  - id: DE.AE-08
+    domain: DETECT (DE)
+    category: DE.AE
+    topic: DE.AE outcome
+    summary: Incidents are declared when adverse events meet the defined incident
+      criteria
+    text_origin: public_domain_official
+  - id: RS.MA-01
+    domain: RESPOND (RS)
+    category: RS.MA
+    topic: RS.MA outcome
+    summary: The incident response plan is executed in coordination with relevant
+      third parties once an incident is declared
+    text_origin: public_domain_official
+  - id: RS.MA-02
+    domain: RESPOND (RS)
+    category: RS.MA
+    topic: RS.MA outcome
+    summary: Incident reports are triaged and validated
+    text_origin: public_domain_official
+  - id: RS.MA-03
+    domain: RESPOND (RS)
+    category: RS.MA
+    topic: RS.MA outcome
+    summary: Incidents are categorized and prioritized
+    text_origin: public_domain_official
+  - id: RS.MA-04
+    domain: RESPOND (RS)
+    category: RS.MA
+    topic: RS.MA outcome
+    summary: Incidents are escalated or elevated as needed
+    text_origin: public_domain_official
+  - id: RS.MA-05
+    domain: RESPOND (RS)
+    category: RS.MA
+    topic: RS.MA outcome
+    summary: The criteria for initiating incident recovery are applied
+    text_origin: public_domain_official
+  - id: RS.AN-03
+    domain: RESPOND (RS)
+    category: RS.AN
+    topic: RS.AN outcome
+    summary: Analysis is performed to establish what has taken place during an
+      incident and the root cause of the incident
+    text_origin: public_domain_official
+  - id: RS.AN-06
+    domain: RESPOND (RS)
+    category: RS.AN
+    topic: RS.AN outcome
+    summary: Actions performed during an investigation are recorded, and the
+      records' integrity and provenance are preserved
+    text_origin: public_domain_official
+  - id: RS.AN-07
+    domain: RESPOND (RS)
+    category: RS.AN
+    topic: RS.AN outcome
+    summary: Incident data and metadata are collected, and their integrity and
+      provenance are preserved
+    text_origin: public_domain_official
+  - id: RS.AN-08
+    domain: RESPOND (RS)
+    category: RS.AN
+    topic: RS.AN outcome
+    summary: An incident's magnitude is estimated and validated
+    text_origin: public_domain_official
+  - id: RS.CO-02
+    domain: RESPOND (RS)
+    category: RS.CO
+    topic: RS.CO outcome
+    summary: Internal and external stakeholders are notified of incidents
+    text_origin: public_domain_official
+  - id: RS.CO-03
+    domain: RESPOND (RS)
+    category: RS.CO
+    topic: RS.CO outcome
+    summary: Information is shared with designated internal and external stakeholders
+    text_origin: public_domain_official
+  - id: RS.MI-01
+    domain: RESPOND (RS)
+    category: RS.MI
+    topic: RS.MI outcome
+    summary: Incidents are contained
+    text_origin: public_domain_official
+  - id: RS.MI-02
+    domain: RESPOND (RS)
+    category: RS.MI
+    topic: RS.MI outcome
+    summary: Incidents are eradicated
+    text_origin: public_domain_official
+  - id: RC.RP-01
+    domain: RECOVER (RC)
+    category: RC.RP
+    topic: RC.RP outcome
+    summary: The recovery portion of the incident response plan is executed once
+      initiated from the incident response process
+    text_origin: public_domain_official
+  - id: RC.RP-02
+    domain: RECOVER (RC)
+    category: RC.RP
+    topic: RC.RP outcome
+    summary: Recovery actions are selected, scoped, prioritized, and performed
+    text_origin: public_domain_official
+  - id: RC.RP-03
+    domain: RECOVER (RC)
+    category: RC.RP
+    topic: RC.RP outcome
+    summary: The integrity of backups and other restoration assets is verified
+      before using them for restoration
+    text_origin: public_domain_official
+  - id: RC.RP-04
+    domain: RECOVER (RC)
+    category: RC.RP
+    topic: RC.RP outcome
+    summary: Critical mission functions and cybersecurity risk management are
+      considered to establish post-incident operational norms
+    text_origin: public_domain_official
+  - id: RC.RP-05
+    domain: RECOVER (RC)
+    category: RC.RP
+    topic: RC.RP outcome
+    summary: The integrity of restored assets is verified, systems and services are
+      restored, and normal operating status is confirmed
+    text_origin: public_domain_official
+  - id: RC.RP-06
+    domain: RECOVER (RC)
+    category: RC.RP
+    topic: RC.RP outcome
+    summary: The end of incident recovery is declared based on criteria, and
+      incident-related documentation is completed
+    text_origin: public_domain_official
+  - id: RC.CO-03
+    domain: RECOVER (RC)
+    category: RC.CO
+    topic: RC.CO outcome
+    summary: Recovery activities and progress in restoring operational capabilities
+      are communicated to designated internal and external stakeholders
+    text_origin: public_domain_official
+  - id: RC.CO-04
+    domain: RECOVER (RC)
+    category: RC.CO
+    topic: RC.CO outcome
+    summary: Public updates on incident recovery are shared using approved methods
+      and messaging
+    text_origin: public_domain_official

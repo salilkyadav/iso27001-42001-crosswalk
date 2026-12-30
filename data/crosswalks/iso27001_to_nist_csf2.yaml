@@ -1,0 +1,2728 @@
+crosswalk_id: iso27001_to_nist_csf2
+title: ISO/IEC 27001:2022 Annex A to NIST CSF 2.0 (Official NIST OLIR)
+source_framework: iso27001_2022
+target_framework: nist_csf_2_0
+version: 0.1.0
+license: CC-BY-4.0
+provenance_summary: All 301 mappings across all 93 ISO/IEC 27001:2022 Annex A
+  controls are extracted directly from the official NIST CSF 2.0 Reference Tool
+  (OLIR Informative References). Because the Reference Tool workbook lists
+  informative references without per-pair set-theory relationship labels,
+  relationship is recorded conservatively as 'related'.
+source_references:
+  - name: NIST CSF 2.0 Informative References
+    url: https://www.nist.gov/cyberframework/informative-references
+    accessed: 2026-12-30
+  - name: NIST CSF 2.0 Reference Tool Download (olirids=all)
+    url: https://csrc.nist.gov/extensions/nudp/services/json/csf/download?olirids=all
+    accessed: 2026-12-30
+mappings:
+  - source_id: A.5.1
+    target_id: GV.OV-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.1 (Security governance policies) to GV.OV-01.
+  - source_id: A.5.1
+    target_id: GV.OV-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.1 (Security governance policies) to GV.OV-02.
+  - source_id: A.5.1
+    target_id: GV.OV-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.1 (Security governance policies) to GV.OV-03.
+  - source_id: A.5.1
+    target_id: GV.PO-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.1 (Security governance policies) to GV.PO-01.
+  - source_id: A.5.1
+    target_id: GV.PO-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.1 (Security governance policies) to GV.PO-02.
+  - source_id: A.5.1
+    target_id: GV.RM-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.1 (Security governance policies) to GV.RM-01.
+  - source_id: A.5.1
+    target_id: GV.RM-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.1 (Security governance policies) to GV.RM-02.
+  - source_id: A.5.1
+    target_id: GV.RM-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.1 (Security governance policies) to GV.RM-03.
+  - source_id: A.5.1
+    target_id: GV.RM-04
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.1 (Security governance policies) to GV.RM-04.
+  - source_id: A.5.1
+    target_id: GV.RM-05
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.1 (Security governance policies) to GV.RM-05.
+  - source_id: A.5.1
+    target_id: GV.RM-06
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.1 (Security governance policies) to GV.RM-06.
+  - source_id: A.5.1
+    target_id: GV.SC-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.1 (Security governance policies) to GV.SC-01.
+  - source_id: A.5.1
+    target_id: GV.SC-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.1 (Security governance policies) to GV.SC-03.
+  - source_id: A.5.1
+    target_id: PR.AA-05
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.1 (Security governance policies) to PR.AA-05.
+  - source_id: A.5.1
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.1 (Security governance policies) to PR.DS-01.
+  - source_id: A.5.2
+    target_id: GV.RR-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.2 (Security accountability and roles) to GV.RR-02.
+  - source_id: A.5.2
+    target_id: GV.SC-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.2 (Security accountability and roles) to GV.SC-02.
+  - source_id: A.5.2
+    target_id: PR.AT-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.2 (Security accountability and roles) to PR.AT-02.
+  - source_id: A.5.3
+    target_id: GV.OC-05
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.3 (Separation of conflicting duties) to GV.OC-05.
+  - source_id: A.5.3
+    target_id: GV.RR-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.3 (Separation of conflicting duties) to GV.RR-02.
+  - source_id: A.5.3
+    target_id: PR.AA-05
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.3 (Separation of conflicting duties) to PR.AA-05.
+  - source_id: A.5.3
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.3 (Separation of conflicting duties) to PR.DS-01.
+  - source_id: A.5.3
+    target_id: PR.DS-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.3 (Separation of conflicting duties) to PR.DS-02.
+  - source_id: A.5.3
+    target_id: PR.DS-10
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.3 (Separation of conflicting duties) to PR.DS-10.
+  - source_id: A.5.4
+    target_id: GV.RR-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.4 (Leadership enforcement duties) to GV.RR-01.
+  - source_id: A.5.4
+    target_id: GV.SC-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.4 (Leadership enforcement duties) to GV.SC-02.
+  - source_id: A.5.5
+    target_id: GV.OV-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.5 (Liaison with regulators and law enforcement) to GV.OV-01.
+  - source_id: A.5.6
+    target_id: GV.OV-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.6 (Engagement with security communities) to GV.OV-01.
+  - source_id: A.5.7
+    target_id: DE.AE-07
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.7 (Actionable threat intelligence) to DE.AE-07.
+  - source_id: A.5.7
+    target_id: ID.RA-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.7 (Actionable threat intelligence) to ID.RA-02.
+  - source_id: A.5.7
+    target_id: ID.RA-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.7 (Actionable threat intelligence) to ID.RA-03.
+  - source_id: A.5.7
+    target_id: ID.RA-05
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.7 (Actionable threat intelligence) to ID.RA-05.
+  - source_id: A.5.7
+    target_id: ID.RA-06
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.7 (Actionable threat intelligence) to ID.RA-06.
+  - source_id: A.5.8
+    target_id: GV.OC-05
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.8 (Security embedded in project delivery) to GV.OC-05.
+  - source_id: A.5.8
+    target_id: ID.AM-08
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.8 (Security embedded in project delivery) to ID.AM-08.
+  - source_id: A.5.9
+    target_id: ID.AM-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.9 (Asset and information register) to ID.AM-01.
+  - source_id: A.5.9
+    target_id: ID.AM-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.9 (Asset and information register) to ID.AM-02.
+  - source_id: A.5.9
+    target_id: ID.AM-05
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.9 (Asset and information register) to ID.AM-05.
+  - source_id: A.5.9
+    target_id: ID.AM-07
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.9 (Asset and information register) to ID.AM-07.
+  - source_id: A.5.9
+    target_id: ID.AM-08
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.9 (Asset and information register) to ID.AM-08.
+  - source_id: A.5.9
+    target_id: PR.PS-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.9 (Asset and information register) to PR.PS-02.
+  - source_id: A.5.9
+    target_id: PR.PS-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.9 (Asset and information register) to PR.PS-03.
+  - source_id: A.5.10
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.10 (Permitted use of organizational assets) to PR.DS-01.
+  - source_id: A.5.10
+    target_id: PR.DS-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.10 (Permitted use of organizational assets) to PR.DS-02.
+  - source_id: A.5.10
+    target_id: PR.DS-10
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.10 (Permitted use of organizational assets) to PR.DS-10.
+  - source_id: A.5.11
+    target_id: ID.AM-08
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.11 (Asset recovery on departure) to ID.AM-08.
+  - source_id: A.5.12
+    target_id: ID.AM-05
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.12 (Information sensitivity classification) to ID.AM-05.
+  - source_id: A.5.12
+    target_id: ID.AM-08
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.12 (Information sensitivity classification) to ID.AM-08.
+  - source_id: A.5.12
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.12 (Information sensitivity classification) to PR.DS-01.
+  - source_id: A.5.13
+    target_id: ID.AM-05
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.13 (Data marking and labeling) to ID.AM-05.
+  - source_id: A.5.13
+    target_id: ID.AM-08
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.13 (Data marking and labeling) to ID.AM-08.
+  - source_id: A.5.13
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.13 (Data marking and labeling) to PR.DS-01.
+  - source_id: A.5.13
+    target_id: PR.DS-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.13 (Data marking and labeling) to PR.DS-02.
+  - source_id: A.5.13
+    target_id: PR.DS-10
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.13 (Data marking and labeling) to PR.DS-10.
+  - source_id: A.5.14
+    target_id: ID.AM-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.14 (Controlled information exchange) to ID.AM-03.
+  - source_id: A.5.14
+    target_id: PR.AA-05
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.14 (Controlled information exchange) to PR.AA-05.
+  - source_id: A.5.14
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.14 (Controlled information exchange) to PR.DS-01.
+  - source_id: A.5.14
+    target_id: PR.DS-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.14 (Controlled information exchange) to PR.DS-02.
+  - source_id: A.5.14
+    target_id: PR.DS-10
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.14 (Controlled information exchange) to PR.DS-10.
+  - source_id: A.5.15
+    target_id: PR.AA-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.15 (Logical and physical access governance) to PR.AA-01.
+  - source_id: A.5.15
+    target_id: PR.AA-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.15 (Logical and physical access governance) to PR.AA-03.
+  - source_id: A.5.15
+    target_id: PR.AA-05
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.15 (Logical and physical access governance) to PR.AA-05.
+  - source_id: A.5.15
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.15 (Logical and physical access governance) to PR.DS-01.
+  - source_id: A.5.15
+    target_id: PR.DS-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.15 (Logical and physical access governance) to PR.DS-02.
+  - source_id: A.5.15
+    target_id: PR.DS-10
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.15 (Logical and physical access governance) to PR.DS-10.
+  - source_id: A.5.16
+    target_id: PR.AA-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.16 (User and service identity lifecycle) to PR.AA-01.
+  - source_id: A.5.16
+    target_id: PR.AA-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.16 (User and service identity lifecycle) to PR.AA-03.
+  - source_id: A.5.16
+    target_id: PR.AA-04
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.16 (User and service identity lifecycle) to PR.AA-04.
+  - source_id: A.5.16
+    target_id: PR.AA-05
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.16 (User and service identity lifecycle) to PR.AA-05.
+  - source_id: A.5.17
+    target_id: PR.AA-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.17 (Credential and secret handling) to PR.AA-03.
+  - source_id: A.5.17
+    target_id: PR.AA-05
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.17 (Credential and secret handling) to PR.AA-05.
+  - source_id: A.5.18
+    target_id: PR.AA-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.18 (Access provisioning and periodic review) to PR.AA-01.
+  - source_id: A.5.18
+    target_id: PR.AA-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.18 (Access provisioning and periodic review) to PR.AA-03.
+  - source_id: A.5.18
+    target_id: PR.AA-05
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.18 (Access provisioning and periodic review) to PR.AA-05.
+  - source_id: A.5.19
+    target_id: GV.OV-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.19 (Third-party vendor risk management) to GV.OV-01.
+  - source_id: A.5.19
+    target_id: GV.OV-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.19 (Third-party vendor risk management) to GV.OV-02.
+  - source_id: A.5.19
+    target_id: GV.OV-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.19 (Third-party vendor risk management) to GV.OV-03.
+  - source_id: A.5.19
+    target_id: GV.RM-05
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.19 (Third-party vendor risk management) to GV.RM-05.
+  - source_id: A.5.19
+    target_id: GV.SC-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.19 (Third-party vendor risk management) to GV.SC-01.
+  - source_id: A.5.19
+    target_id: GV.SC-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.19 (Third-party vendor risk management) to GV.SC-03.
+  - source_id: A.5.19
+    target_id: GV.SC-04
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.19 (Third-party vendor risk management) to GV.SC-04.
+  - source_id: A.5.19
+    target_id: GV.SC-05
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.19 (Third-party vendor risk management) to GV.SC-05.
+  - source_id: A.5.19
+    target_id: GV.SC-06
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.19 (Third-party vendor risk management) to GV.SC-06.
+  - source_id: A.5.19
+    target_id: GV.SC-07
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.19 (Third-party vendor risk management) to GV.SC-07.
+  - source_id: A.5.19
+    target_id: GV.SC-09
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.19 (Third-party vendor risk management) to GV.SC-09.
+  - source_id: A.5.19
+    target_id: GV.SC-10
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.19 (Third-party vendor risk management) to GV.SC-10.
+  - source_id: A.5.19
+    target_id: ID.AM-08
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.19 (Third-party vendor risk management) to ID.AM-08.
+  - source_id: A.5.19
+    target_id: ID.IM-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.19 (Third-party vendor risk management) to ID.IM-02.
+  - source_id: A.5.19
+    target_id: ID.RA-09
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.19 (Third-party vendor risk management) to ID.RA-09.
+  - source_id: A.5.19
+    target_id: ID.RA-10
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.19 (Third-party vendor risk management) to ID.RA-10.
+  - source_id: A.5.20
+    target_id: GV.OC-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.20 (Security clauses in vendor contracts) to GV.OC-03.
+  - source_id: A.5.20
+    target_id: GV.OC-04
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.20 (Security clauses in vendor contracts) to GV.OC-04.
+  - source_id: A.5.20
+    target_id: GV.OV-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.20 (Security clauses in vendor contracts) to GV.OV-03.
+  - source_id: A.5.20
+    target_id: GV.SC-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.20 (Security clauses in vendor contracts) to GV.SC-01.
+  - source_id: A.5.20
+    target_id: GV.SC-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.20 (Security clauses in vendor contracts) to GV.SC-03.
+  - source_id: A.5.20
+    target_id: GV.SC-05
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.20 (Security clauses in vendor contracts) to GV.SC-05.
+  - source_id: A.5.20
+    target_id: GV.SC-06
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.20 (Security clauses in vendor contracts) to GV.SC-06.
+  - source_id: A.5.20
+    target_id: GV.SC-07
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.20 (Security clauses in vendor contracts) to GV.SC-07.
+  - source_id: A.5.20
+    target_id: GV.SC-09
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.20 (Security clauses in vendor contracts) to GV.SC-09.
+  - source_id: A.5.20
+    target_id: GV.SC-10
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.20 (Security clauses in vendor contracts) to GV.SC-10.
+  - source_id: A.5.20
+    target_id: ID.RA-09
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.20 (Security clauses in vendor contracts) to ID.RA-09.
+  - source_id: A.5.20
+    target_id: ID.RA-10
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.20 (Security clauses in vendor contracts) to ID.RA-10.
+  - source_id: A.5.21
+    target_id: GV.SC-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.21 (ICT supply chain risk controls) to GV.SC-01.
+  - source_id: A.5.21
+    target_id: GV.SC-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.21 (ICT supply chain risk controls) to GV.SC-03.
+  - source_id: A.5.21
+    target_id: GV.SC-09
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.21 (ICT supply chain risk controls) to GV.SC-09.
+  - source_id: A.5.21
+    target_id: GV.SC-10
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.21 (ICT supply chain risk controls) to GV.SC-10.
+  - source_id: A.5.22
+    target_id: DE.CM-06
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.22 (Ongoing vendor performance oversight) to DE.CM-06.
+  - source_id: A.5.22
+    target_id: GV.SC-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.22 (Ongoing vendor performance oversight) to GV.SC-01.
+  - source_id: A.5.22
+    target_id: GV.SC-04
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.22 (Ongoing vendor performance oversight) to GV.SC-04.
+  - source_id: A.5.22
+    target_id: GV.SC-07
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.22 (Ongoing vendor performance oversight) to GV.SC-07.
+  - source_id: A.5.22
+    target_id: GV.SC-09
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.22 (Ongoing vendor performance oversight) to GV.SC-09.
+  - source_id: A.5.22
+    target_id: GV.SC-10
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.22 (Ongoing vendor performance oversight) to GV.SC-10.
+  - source_id: A.5.22
+    target_id: ID.AM-04
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.22 (Ongoing vendor performance oversight) to ID.AM-04.
+  - source_id: A.5.22
+    target_id: ID.AM-08
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.22 (Ongoing vendor performance oversight) to ID.AM-08.
+  - source_id: A.5.22
+    target_id: ID.RA-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.22 (Ongoing vendor performance oversight) to ID.RA-02.
+  - source_id: A.5.22
+    target_id: ID.RA-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.22 (Ongoing vendor performance oversight) to ID.RA-03.
+  - source_id: A.5.22
+    target_id: ID.RA-09
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.22 (Ongoing vendor performance oversight) to ID.RA-09.
+  - source_id: A.5.22
+    target_id: ID.RA-10
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.22 (Ongoing vendor performance oversight) to ID.RA-10.
+  - source_id: A.5.23
+    target_id: PR.DS-10
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.23 (Cloud service security governance) to PR.DS-10.
+  - source_id: A.5.24
+    target_id: DE.AE-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.24 (Incident response readiness) to DE.AE-02.
+  - source_id: A.5.24
+    target_id: GV.OV-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.24 (Incident response readiness) to GV.OV-01.
+  - source_id: A.5.24
+    target_id: ID.IM-04
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.24 (Incident response readiness) to ID.IM-04.
+  - source_id: A.5.24
+    target_id: RS.MA-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.24 (Incident response readiness) to RS.MA-02.
+  - source_id: A.5.25
+    target_id: DE.AE-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.25 (Triage of security events) to DE.AE-02.
+  - source_id: A.5.25
+    target_id: DE.AE-04
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.25 (Triage of security events) to DE.AE-04.
+  - source_id: A.5.25
+    target_id: DE.AE-08
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.25 (Triage of security events) to DE.AE-08.
+  - source_id: A.5.25
+    target_id: RS.AN-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.25 (Triage of security events) to RS.AN-03.
+  - source_id: A.5.25
+    target_id: RS.AN-08
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.25 (Triage of security events) to RS.AN-08.
+  - source_id: A.5.25
+    target_id: RS.MA-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.25 (Triage of security events) to RS.MA-03.
+  - source_id: A.5.25
+    target_id: RS.MA-05
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.25 (Triage of security events) to RS.MA-05.
+  - source_id: A.5.26
+    target_id: DE.AE-06
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.26 (Structured incident handling) to DE.AE-06.
+  - source_id: A.5.26
+    target_id: DE.AE-08
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.26 (Structured incident handling) to DE.AE-08.
+  - source_id: A.5.26
+    target_id: GV.SC-08
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.26 (Structured incident handling) to GV.SC-08.
+  - source_id: A.5.26
+    target_id: ID.IM-04
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.26 (Structured incident handling) to ID.IM-04.
+  - source_id: A.5.26
+    target_id: RC.RP-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.26 (Structured incident handling) to RC.RP-01.
+  - source_id: A.5.26
+    target_id: RC.RP-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.26 (Structured incident handling) to RC.RP-02.
+  - source_id: A.5.26
+    target_id: RC.RP-05
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.26 (Structured incident handling) to RC.RP-05.
+  - source_id: A.5.26
+    target_id: RS.CO-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.26 (Structured incident handling) to RS.CO-02.
+  - source_id: A.5.26
+    target_id: RS.CO-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.26 (Structured incident handling) to RS.CO-03.
+  - source_id: A.5.26
+    target_id: RS.MA-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.26 (Structured incident handling) to RS.MA-01.
+  - source_id: A.5.26
+    target_id: RS.MA-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.26 (Structured incident handling) to RS.MA-02.
+  - source_id: A.5.26
+    target_id: RS.MA-04
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.26 (Structured incident handling) to RS.MA-04.
+  - source_id: A.5.26
+    target_id: RS.MI-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.26 (Structured incident handling) to RS.MI-01.
+  - source_id: A.5.26
+    target_id: RS.MI-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.26 (Structured incident handling) to RS.MI-02.
+  - source_id: A.5.27
+    target_id: GV.OV-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.27 (Post-incident improvement) to GV.OV-02.
+  - source_id: A.5.27
+    target_id: ID.IM-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.27 (Post-incident improvement) to ID.IM-03.
+  - source_id: A.5.27
+    target_id: ID.IM-04
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.27 (Post-incident improvement) to ID.IM-04.
+  - source_id: A.5.27
+    target_id: RC.RP-06
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.27 (Post-incident improvement) to RC.RP-06.
+  - source_id: A.5.27
+    target_id: RS.AN-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.27 (Post-incident improvement) to RS.AN-03.
+  - source_id: A.5.27
+    target_id: RS.MA-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.27 (Post-incident improvement) to RS.MA-01.
+  - source_id: A.5.27
+    target_id: RS.MA-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.27 (Post-incident improvement) to RS.MA-02.
+  - source_id: A.5.28
+    target_id: RC.CO-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.28 (Forensic evidence preservation) to RC.CO-03.
+  - source_id: A.5.28
+    target_id: RS.AN-06
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.28 (Forensic evidence preservation) to RS.AN-06.
+  - source_id: A.5.28
+    target_id: RS.AN-07
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.28 (Forensic evidence preservation) to RS.AN-07.
+  - source_id: A.5.28
+    target_id: RS.MA-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.28 (Forensic evidence preservation) to RS.MA-01.
+  - source_id: A.5.28
+    target_id: RS.MA-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.28 (Forensic evidence preservation) to RS.MA-02.
+  - source_id: A.5.29
+    target_id: PR.IR-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.29 (Security continuity during disruption) to PR.IR-03.
+  - source_id: A.5.29
+    target_id: RC.RP-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.29 (Security continuity during disruption) to RC.RP-01.
+  - source_id: A.5.30
+    target_id: RC.RP-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.30 (Technology resilience for continuity) to RC.RP-02.
+  - source_id: A.5.31
+    target_id: GV.OC-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.31 (Legal and contractual obligation tracking) to GV.OC-03.
+  - source_id: A.5.31
+    target_id: GV.OC-04
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.31 (Legal and contractual obligation tracking) to GV.OC-04.
+  - source_id: A.5.31
+    target_id: GV.PO-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.31 (Legal and contractual obligation tracking) to GV.PO-02.
+  - source_id: A.5.31
+    target_id: GV.SC-05
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.31 (Legal and contractual obligation tracking) to GV.SC-05.
+  - source_id: A.5.31
+    target_id: GV.SC-06
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.31 (Legal and contractual obligation tracking) to GV.SC-06.
+  - source_id: A.5.31
+    target_id: GV.SC-07
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.31 (Legal and contractual obligation tracking) to GV.SC-07.
+  - source_id: A.5.32
+    target_id: GV.PO-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.32 (Intellectual property compliance) to GV.PO-02.
+  - source_id: A.5.33
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.33 (Integrity and retention of records) to PR.DS-01.
+  - source_id: A.5.34
+    target_id: GV.PO-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.34 (Personal data and privacy protection) to GV.PO-02.
+  - source_id: A.5.35
+    target_id: GV.OV-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.35 (Independent security assurance reviews) to GV.OV-02.
+  - source_id: A.5.35
+    target_id: ID.IM-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.35 (Independent security assurance reviews) to ID.IM-01.
+  - source_id: A.5.35
+    target_id: ID.IM-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.35 (Independent security assurance reviews) to ID.IM-02.
+  - source_id: A.5.36
+    target_id: GV.OV-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.36 (Internal compliance verification) to GV.OV-02.
+  - source_id: A.5.37
+    target_id: GV.PO-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.5.37 (Standardized operating procedures) to GV.PO-01.
+  - source_id: A.6.1
+    target_id: GV.PO-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.6.1 (Pre-employment background vetting) to GV.PO-01.
+  - source_id: A.6.1
+    target_id: GV.RR-04
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.6.1 (Pre-employment background vetting) to GV.RR-04.
+  - source_id: A.6.1
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.6.1 (Pre-employment background vetting) to PR.DS-01.
+  - source_id: A.6.1
+    target_id: PR.DS-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.6.1 (Pre-employment background vetting) to PR.DS-02.
+  - source_id: A.6.1
+    target_id: PR.DS-10
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.6.1 (Pre-employment background vetting) to PR.DS-10.
+  - source_id: A.6.2
+    target_id: GV.PO-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.6.2 (Security obligations in employment terms) to GV.PO-01.
+  - source_id: A.6.2
+    target_id: GV.RR-04
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.6.2 (Security obligations in employment terms) to GV.RR-04.
+  - source_id: A.6.2
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.6.2 (Security obligations in employment terms) to PR.DS-01.
+  - source_id: A.6.2
+    target_id: PR.DS-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.6.2 (Security obligations in employment terms) to PR.DS-02.
+  - source_id: A.6.2
+    target_id: PR.DS-10
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.6.2 (Security obligations in employment terms) to PR.DS-10.
+  - source_id: A.6.3
+    target_id: GV.RR-04
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.6.3 (Security awareness and role training) to GV.RR-04.
+  - source_id: A.6.3
+    target_id: PR.AT-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.6.3 (Security awareness and role training) to PR.AT-01.
+  - source_id: A.6.3
+    target_id: PR.AT-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.6.3 (Security awareness and role training) to PR.AT-02.
+  - source_id: A.6.4
+    target_id: GV.PO-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.6.4 (Consequences for policy breaches) to GV.PO-01.
+  - source_id: A.6.4
+    target_id: GV.RR-04
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.6.4 (Consequences for policy breaches) to GV.RR-04.
+  - source_id: A.6.5
+    target_id: GV.PO-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.6.5 (Post-departure confidentiality duties) to GV.PO-01.
+  - source_id: A.6.5
+    target_id: GV.RR-04
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.6.5 (Post-departure confidentiality duties) to GV.RR-04.
+  - source_id: A.6.5
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.6.5 (Post-departure confidentiality duties) to PR.DS-01.
+  - source_id: A.6.5
+    target_id: PR.DS-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.6.5 (Post-departure confidentiality duties) to PR.DS-02.
+  - source_id: A.6.5
+    target_id: PR.DS-10
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.6.5 (Post-departure confidentiality duties) to PR.DS-10.
+  - source_id: A.6.6
+    target_id: GV.RR-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.6.6 (Non-disclosure agreements) to GV.RR-03.
+  - source_id: A.6.6
+    target_id: GV.RR-04
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.6.6 (Non-disclosure agreements) to GV.RR-04.
+  - source_id: A.6.7
+    target_id: GV.PO-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.6.7 (Secure remote and hybrid work) to GV.PO-01.
+  - source_id: A.6.7
+    target_id: GV.RR-04
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.6.7 (Secure remote and hybrid work) to GV.RR-04.
+  - source_id: A.6.8
+    target_id: GV.PO-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.6.8 (Workforce security event reporting) to GV.PO-01.
+  - source_id: A.6.8
+    target_id: GV.RR-04
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.6.8 (Workforce security event reporting) to GV.RR-04.
+  - source_id: A.6.8
+    target_id: RS.MA-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.6.8 (Workforce security event reporting) to RS.MA-02.
+  - source_id: A.7.1
+    target_id: PR.AA-06
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.7.1 (Facility perimeter defenses) to PR.AA-06.
+  - source_id: A.7.2
+    target_id: PR.AA-06
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.7.2 (Controlled facility entry) to PR.AA-06.
+  - source_id: A.7.3
+    target_id: PR.AA-06
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.7.3 (Protection of workrooms and offices) to PR.AA-06.
+  - source_id: A.7.4
+    target_id: DE.CM-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.7.4 (Physical intrusion monitoring) to DE.CM-02.
+  - source_id: A.7.4
+    target_id: DE.CM-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.7.4 (Physical intrusion monitoring) to DE.CM-03.
+  - source_id: A.7.4
+    target_id: PR.AA-06
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.7.4 (Physical intrusion monitoring) to PR.AA-06.
+  - source_id: A.7.5
+    target_id: PR.IR-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.7.5 (Environmental hazard resilience) to PR.IR-02.
+  - source_id: A.7.6
+    target_id: PR.IR-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.7.6 (Rules for restricted areas) to PR.IR-02.
+  - source_id: A.7.7
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.7.7 (Unattended workspace hygiene) to PR.DS-01.
+  - source_id: A.7.7
+    target_id: PR.IR-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.7.7 (Unattended workspace hygiene) to PR.IR-02.
+  - source_id: A.7.8
+    target_id: PR.IR-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.7.8 (Safe hardware placement) to PR.IR-02.
+  - source_id: A.7.9
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.7.9 (Off-premises equipment security) to PR.DS-01.
+  - source_id: A.7.10
+    target_id: ID.AM-08
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.7.10 (Removable and storage media lifecycle) to ID.AM-08.
+  - source_id: A.7.10
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.7.10 (Removable and storage media lifecycle) to PR.DS-01.
+  - source_id: A.7.11
+    target_id: PR.IR-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.7.11 (Utility and power continuity) to PR.IR-02.
+  - source_id: A.7.12
+    target_id: PR.AA-06
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.7.12 (Physical cabling protection) to PR.AA-06.
+  - source_id: A.7.12
+    target_id: PR.IR-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.7.12 (Physical cabling protection) to PR.IR-02.
+  - source_id: A.7.13
+    target_id: ID.AM-08
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.7.13 (Hardware upkeep and servicing) to ID.AM-08.
+  - source_id: A.7.13
+    target_id: PR.IR-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.7.13 (Hardware upkeep and servicing) to PR.IR-02.
+  - source_id: A.7.14
+    target_id: ID.AM-08
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.7.14 (Sanitization before hardware disposal) to ID.AM-08.
+  - source_id: A.7.14
+    target_id: PR.IR-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.7.14 (Sanitization before hardware disposal) to PR.IR-02.
+  - source_id: A.8.1
+    target_id: PR.PS-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.1 (Endpoint device protection) to PR.PS-03.
+  - source_id: A.8.2
+    target_id: PR.AA-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.2 (Elevated privilege controls) to PR.AA-01.
+  - source_id: A.8.2
+    target_id: PR.AA-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.2 (Elevated privilege controls) to PR.AA-02.
+  - source_id: A.8.2
+    target_id: PR.AA-05
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.2 (Elevated privilege controls) to PR.AA-05.
+  - source_id: A.8.2
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.2 (Elevated privilege controls) to PR.DS-01.
+  - source_id: A.8.2
+    target_id: PR.DS-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.2 (Elevated privilege controls) to PR.DS-02.
+  - source_id: A.8.2
+    target_id: PR.DS-10
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.2 (Elevated privilege controls) to PR.DS-10.
+  - source_id: A.8.3
+    target_id: PR.AA-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.3 (Enforced data access boundaries) to PR.AA-02.
+  - source_id: A.8.3
+    target_id: PR.AA-05
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.3 (Enforced data access boundaries) to PR.AA-05.
+  - source_id: A.8.3
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.3 (Enforced data access boundaries) to PR.DS-01.
+  - source_id: A.8.3
+    target_id: PR.DS-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.3 (Enforced data access boundaries) to PR.DS-02.
+  - source_id: A.8.3
+    target_id: PR.DS-10
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.3 (Enforced data access boundaries) to PR.DS-10.
+  - source_id: A.8.4
+    target_id: PR.AA-05
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.4 (Source code repository protection) to PR.AA-05.
+  - source_id: A.8.4
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.4 (Source code repository protection) to PR.DS-01.
+  - source_id: A.8.4
+    target_id: PR.DS-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.4 (Source code repository protection) to PR.DS-02.
+  - source_id: A.8.4
+    target_id: PR.DS-10
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.4 (Source code repository protection) to PR.DS-10.
+  - source_id: A.8.5
+    target_id: PR.AA-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.5 (Strong authentication mechanisms) to PR.AA-01.
+  - source_id: A.8.5
+    target_id: PR.AA-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.5 (Strong authentication mechanisms) to PR.AA-02.
+  - source_id: A.8.5
+    target_id: PR.AA-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.5 (Strong authentication mechanisms) to PR.AA-03.
+  - source_id: A.8.5
+    target_id: PR.AA-05
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.5 (Strong authentication mechanisms) to PR.AA-05.
+  - source_id: A.8.6
+    target_id: DE.CM-09
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.6 (Resource capacity forecasting) to DE.CM-09.
+  - source_id: A.8.6
+    target_id: PR.IR-04
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.6 (Resource capacity forecasting) to PR.IR-04.
+  - source_id: A.8.7
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.7 (Anti-malware defenses) to PR.DS-01.
+  - source_id: A.8.7
+    target_id: PR.PS-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.7 (Anti-malware defenses) to PR.PS-02.
+  - source_id: A.8.8
+    target_id: ID.RA-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.8 (Vulnerability scanning and remediation) to ID.RA-01.
+  - source_id: A.8.8
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.8 (Vulnerability scanning and remediation) to PR.DS-01.
+  - source_id: A.8.8
+    target_id: PR.PS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.8 (Vulnerability scanning and remediation) to PR.PS-01.
+  - source_id: A.8.9
+    target_id: PR.PS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.9 (Hardened configuration management) to PR.PS-01.
+  - source_id: A.8.10
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.10 (Timely data erasure) to PR.DS-01.
+  - source_id: A.8.11
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.11 (Data masking and obfuscation) to PR.DS-01.
+  - source_id: A.8.12
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.12 (Data exfiltration prevention) to PR.DS-01.
+  - source_id: A.8.13
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.13 (Resilient backup copies) to PR.DS-01.
+  - source_id: A.8.13
+    target_id: PR.DS-11
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.13 (Resilient backup copies) to PR.DS-11.
+  - source_id: A.8.13
+    target_id: RC.RP-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.13 (Resilient backup copies) to RC.RP-03.
+  - source_id: A.8.13
+    target_id: RC.RP-06
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.13 (Resilient backup copies) to RC.RP-06.
+  - source_id: A.8.14
+    target_id: PR.IR-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.14 (Fault-tolerant system redundancy) to PR.IR-03.
+  - source_id: A.8.15
+    target_id: DE.AE-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.15 (Audit log generation and retention) to DE.AE-03.
+  - source_id: A.8.15
+    target_id: DE.CM-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.15 (Audit log generation and retention) to DE.CM-01.
+  - source_id: A.8.15
+    target_id: PR.PS-04
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.15 (Audit log generation and retention) to PR.PS-04.
+  - source_id: A.8.16
+    target_id: DE.AE-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.16 (Continuous anomalous activity monitoring) to DE.AE-03.
+  - source_id: A.8.16
+    target_id: DE.CM-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.16 (Continuous anomalous activity monitoring) to DE.CM-01.
+  - source_id: A.8.16
+    target_id: DE.CM-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.16 (Continuous anomalous activity monitoring) to DE.CM-03.
+  - source_id: A.8.16
+    target_id: DE.CM-06
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.16 (Continuous anomalous activity monitoring) to DE.CM-06.
+  - source_id: A.8.16
+    target_id: DE.CM-09
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.16 (Continuous anomalous activity monitoring) to DE.CM-09.
+  - source_id: A.8.16
+    target_id: ID.RA-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.16 (Continuous anomalous activity monitoring) to ID.RA-02.
+  - source_id: A.8.16
+    target_id: ID.RA-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.16 (Continuous anomalous activity monitoring) to ID.RA-03.
+  - source_id: A.8.17
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.17 (Synchronized system time) to PR.DS-01.
+  - source_id: A.8.17
+    target_id: PR.DS-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.17 (Synchronized system time) to PR.DS-02.
+  - source_id: A.8.17
+    target_id: PR.DS-10
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.17 (Synchronized system time) to PR.DS-10.
+  - source_id: A.8.17
+    target_id: PR.IR-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.17 (Synchronized system time) to PR.IR-03.
+  - source_id: A.8.17
+    target_id: PR.PS-04
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.17 (Synchronized system time) to PR.PS-04.
+  - source_id: A.8.18
+    target_id: PR.AA-05
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.18 (Control of powerful admin utilities) to PR.AA-05.
+  - source_id: A.8.19
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.19 (Controlled production software installation) to PR.DS-01.
+  - source_id: A.8.19
+    target_id: PR.PS-05
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.19 (Controlled production software installation) to PR.PS-05.
+  - source_id: A.8.20
+    target_id: ID.AM-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.20 (Network infrastructure defense) to ID.AM-03.
+  - source_id: A.8.20
+    target_id: PR.DS-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.20 (Network infrastructure defense) to PR.DS-02.
+  - source_id: A.8.20
+    target_id: PR.IR-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.20 (Network infrastructure defense) to PR.IR-01.
+  - source_id: A.8.21
+    target_id: ID.AM-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.21 (Network service security requirements) to ID.AM-03.
+  - source_id: A.8.21
+    target_id: PR.IR-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.21 (Network service security requirements) to PR.IR-01.
+  - source_id: A.8.22
+    target_id: ID.AM-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.22 (Network segmentation) to ID.AM-03.
+  - source_id: A.8.22
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.22 (Network segmentation) to PR.DS-01.
+  - source_id: A.8.22
+    target_id: PR.DS-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.22 (Network segmentation) to PR.DS-02.
+  - source_id: A.8.22
+    target_id: PR.DS-10
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.22 (Network segmentation) to PR.DS-10.
+  - source_id: A.8.22
+    target_id: PR.IR-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.22 (Network segmentation) to PR.IR-01.
+  - source_id: A.8.23
+    target_id: PR.IR-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.23 (Outbound web content filtering) to PR.IR-01.
+  - source_id: A.8.24
+    target_id: PR.DS-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.24 (Cryptographic standards and key lifecycle) to PR.DS-02.
+  - source_id: A.8.25
+    target_id: PR.PS-06
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.25 (Secure software development lifecycle) to PR.PS-06.
+  - source_id: A.8.26
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.26 (Application security requirements) to PR.DS-01.
+  - source_id: A.8.26
+    target_id: PR.DS-02
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.26 (Application security requirements) to PR.DS-02.
+  - source_id: A.8.26
+    target_id: PR.DS-10
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.26 (Application security requirements) to PR.DS-10.
+  - source_id: A.8.26
+    target_id: PR.PS-06
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.26 (Application security requirements) to PR.PS-06.
+  - source_id: A.8.27
+    target_id: PR.IR-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.27 (Security-by-design architecture) to PR.IR-03.
+  - source_id: A.8.28
+    target_id: PR.PS-06
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.28 (Secure coding standards) to PR.PS-06.
+  - source_id: A.8.29
+    target_id: PR.PS-06
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.29 (Pre-release security testing) to PR.PS-06.
+  - source_id: A.8.30
+    target_id: GV.OV-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.30 (Oversight of outsourced engineering) to GV.OV-03.
+  - source_id: A.8.31
+    target_id: PR.PS-06
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.31 (Environment isolation) to PR.PS-06.
+  - source_id: A.8.32
+    target_id: GV.OV-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.32 (Formal change control) to GV.OV-03.
+  - source_id: A.8.32
+    target_id: ID.RA-07
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.32 (Formal change control) to ID.RA-07.
+  - source_id: A.8.33
+    target_id: PR.DS-01
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.33 (Protection of test datasets) to PR.DS-01.
+  - source_id: A.8.34
+    target_id: GV.OV-03
+    relationship: related
+    confidence: high
+    provenance: nist_olir_official
+    source_citation: NIST CSF 2.0 Reference Tool — Official OLIR Informative
+      References (https://www.nist.gov/cyberframework/informative-references)
+    rationale: Listed as an official NIST CSF 2.0 OLIR informative reference linking
+      A.8.34 (Safeguards during live audit testing) to GV.OV-03.

@@ -1,0 +1,528 @@
+crosswalk_id: iso42001_to_iso27001
+title: ISO/IEC 42001:2023 Annex A to ISO/IEC 27001:2022 Annex A Crosswalk
+source_framework: iso42001_2023
+target_framework: iso27001_2022
+version: 0.1.0
+license: CC-BY-4.0
+provenance_summary: Practitioner author-judgement crosswalk designed for
+  integrated ISMS + AIMS programs. Controls unique to AI ethics, societal harm,
+  statistical dataset quality, user transparency notices, intended-purpose
+  bounds, and human-in-the-loop oversight (A.5.5, A.7.4, A.8.2, A.9.3, A.9.4)
+  are intentionally left unmapped to ISO 27001:2022 Annex A to surface genuine
+  governance gaps.
+mappings:
+  - source_id: A.2.2
+    target_id: A.5.1
+    relationship: subset
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: AI governance policy specializes enterprise security and governance
+      policy management under a shared policy lifecycle.
+    shared_evidence:
+      - Integrated ISMS/AIMS policy register
+      - Board/leadership policy approval minutes
+  - source_id: A.2.3
+    target_id: A.5.1
+    relationship: intersects
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Aligning AI policies with other enterprise policies directly overlaps
+      with maintaining coherent topic-specific security policies.
+    shared_evidence:
+      - Cross-policy consistency review matrix
+  - source_id: A.2.4
+    target_id: A.5.1
+    relationship: subset
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Scheduled and event-driven AI policy reviews reuse the same annual
+      policy review cadence as ISO 27001 A.5.1.
+    shared_evidence:
+      - Annual policy review log
+      - Version-controlled policy change history
+  - source_id: A.3.2
+    target_id: A.5.2
+    relationship: subset
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Defining AI governance roles mirrors and extends information security
+      role assignment and RACI governance.
+    shared_evidence:
+      - Unified ISMS/AIMS RACI matrix
+      - Job descriptions with security & AI governance duties
+  - source_id: A.3.2
+    target_id: A.5.4
+    relationship: related
+    confidence: medium
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Leadership enforcement of security responsibilities supports
+      operationalizing AI governance accountability.
+    shared_evidence:
+      - Management review attendance and action records
+  - source_id: A.3.3
+    target_id: A.6.8
+    relationship: intersects
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Internal channels for reporting AI concerns share ticketing, triage,
+      and whistleblower infrastructure with security event reporting.
+    shared_evidence:
+      - Unified security & AI concern intake portal
+      - Triage SLA metrics
+  - source_id: A.4.2
+    target_id: A.5.9
+    relationship: subset
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Documenting AI system resources extends the enterprise asset
+      inventory to models, datasets, and AI infrastructure.
+    shared_evidence:
+      - CMDB / integrated asset & AI system register
+  - source_id: A.4.3
+    target_id: A.5.9
+    relationship: subset
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Cataloging training, validation, and operational datasets is a
+      specialized subset of maintaining an information asset register.
+    shared_evidence:
+      - Dataset catalog linked to asset owners
+  - source_id: A.4.3
+    target_id: A.5.12
+    relationship: intersects
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Classifying AI datasets by sensitivity and regulatory constraints
+      reuses enterprise data classification tiers.
+    shared_evidence:
+      - Data classification tags on ML datasets
+  - source_id: A.4.4
+    target_id: A.5.9
+    relationship: subset
+    confidence: medium
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Inventorying ML frameworks, libraries, and model registries parallels
+      software asset inventory management.
+    shared_evidence:
+      - Approved ML tooling & SBOM inventory
+  - source_id: A.4.4
+    target_id: A.8.19
+    relationship: intersects
+    confidence: medium
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Controlling which AI frameworks and packages enter production aligns
+      with governing operational software installation.
+    shared_evidence:
+      - Approved package registry allowlist
+  - source_id: A.4.5
+    target_id: A.5.9
+    relationship: subset
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Tracking AI compute clusters and hosting platforms is a direct subset
+      of IT asset inventory.
+    shared_evidence:
+      - Cloud/GPU infrastructure inventory
+  - source_id: A.4.5
+    target_id: A.8.6
+    relationship: intersects
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Managing AI compute and accelerator resources overlaps with capacity
+      monitoring and forecasting.
+    shared_evidence:
+      - Compute utilization dashboards and capacity plans
+  - source_id: A.4.5
+    target_id: A.5.23
+    relationship: intersects
+    confidence: medium
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: When AI workloads run on cloud platforms, infrastructure governance
+      relies on cloud security controls.
+    shared_evidence:
+      - Cloud architecture review and shared responsibility matrix
+  - source_id: A.4.6
+    target_id: A.6.3
+    relationship: intersects
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Building workforce AI competencies extends existing security
+      awareness and role-based training programs.
+    shared_evidence:
+      - Role-based security & responsible-AI training completion records
+  - source_id: A.5.2
+    target_id: A.5.8
+    relationship: intersects
+    confidence: medium
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Running AI impact assessments prior to build or deployment integrates
+      naturally into project-level security risk gates.
+    shared_evidence:
+      - Project intake & risk/impact gate checklist
+  - source_id: A.5.3
+    target_id: A.5.33
+    relationship: intersects
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Retaining and protecting AI impact assessment documentation reuses
+      enterprise record integrity and retention controls.
+    shared_evidence:
+      - Immutable impact assessment archive with retention schedule
+  - source_id: A.5.4
+    target_id: A.5.34
+    relationship: intersects
+    confidence: medium
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Assessing AI harms to individuals overlaps with privacy impact
+      assessments (DPIAs), though A.5.4 also covers non-privacy fairness and
+      safety harms.
+    shared_evidence:
+      - Combined DPIA + AI Individual Impact Assessment template
+  - source_id: A.6.1.2
+    target_id: A.8.27
+    relationship: intersects
+    confidence: medium
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Setting responsible AI engineering objectives parallels establishing
+      security-by-design architectural principles.
+    shared_evidence:
+      - Unified secure & responsible engineering principles doc
+  - source_id: A.6.1.3
+    target_id: A.8.25
+    relationship: intersects
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Responsible AI design and development workflows integrate directly
+      into the secure software development lifecycle (SSDLC).
+    shared_evidence:
+      - Extended SSDLC policy covering ML/AI lifecycle gates
+  - source_id: A.6.2.2
+    target_id: A.8.26
+    relationship: intersects
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Specifying AI system requirements and risk boundaries aligns with
+      defining application security requirements up front.
+    shared_evidence:
+      - System requirements & risk specification document
+  - source_id: A.6.2.3
+    target_id: A.8.25
+    relationship: intersects
+    confidence: medium
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Maintaining AI design and build documentation aligns with SSDLC
+      design artifacts and traceability.
+    shared_evidence:
+      - Model cards and architecture decision records (ADRs)
+  - source_id: A.6.2.3
+    target_id: A.8.4
+    relationship: related
+    confidence: medium
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Protecting model code, training scripts, and pipeline configs relies
+      on source code repository access controls.
+    shared_evidence:
+      - Repository branch protection and access logs
+  - source_id: A.6.2.4
+    target_id: A.8.29
+    relationship: intersects
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: AI verification and validation (TEVV) parallels pre-release security
+      testing, adding model accuracy, robustness, and bias checks.
+    shared_evidence:
+      - Pre-release security + AI TEVV test sign-off report
+  - source_id: A.6.2.5
+    target_id: A.8.32
+    relationship: intersects
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Controlled AI deployment gates and rollback readiness map directly
+      onto formal change management.
+    shared_evidence:
+      - Change advisory board (CAB) / release approval tickets
+  - source_id: A.6.2.5
+    target_id: A.8.31
+    relationship: related
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Separating model training/staging from production inference
+      environments reuses environment isolation controls.
+    shared_evidence:
+      - Environment segregation architecture diagrams
+  - source_id: A.6.2.6
+    target_id: A.8.16
+    relationship: intersects
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Monitoring deployed AI systems for drift and anomalies shares
+      telemetry pipelines with security activity monitoring.
+    shared_evidence:
+      - Unified SIEM / ML observability alerting dashboards
+  - source_id: A.6.2.6
+    target_id: A.5.37
+    relationship: intersects
+    confidence: medium
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Operating and maintaining deployed AI systems builds on documented IT
+      operating procedures.
+    shared_evidence:
+      - AI operations & model retraining runbooks
+  - source_id: A.6.2.7
+    target_id: A.5.37
+    relationship: intersects
+    confidence: medium
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Maintaining clear technical documentation for AI systems overlaps
+      with maintaining documented operational procedures.
+    shared_evidence:
+      - System technical documentation & model operational guides
+  - source_id: A.6.2.8
+    target_id: A.8.15
+    relationship: subset
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Recording AI lifecycle and inference event logs is a specialized
+      application of enterprise audit logging.
+    shared_evidence:
+      - Centralized immutable audit & AI inference log retention config
+  - source_id: A.6.2.8
+    target_id: A.8.17
+    relationship: related
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Accurate correlation of AI decision and audit logs depends on
+      synchronized system clocks.
+    shared_evidence:
+      - NTP/chrony clock synchronization verification
+  - source_id: A.7.2
+    target_id: A.5.12
+    relationship: intersects
+    confidence: medium
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Governing data used for AI development builds on enterprise data
+      classification and handling rules.
+    shared_evidence:
+      - Data governance policy & dataset classification matrix
+  - source_id: A.7.2
+    target_id: A.8.33
+    relationship: intersects
+    confidence: medium
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Controlling datasets used for model training and evaluation overlaps
+      with safeguarding test datasets.
+    shared_evidence:
+      - Training/test data approval and sanitization records
+  - source_id: A.7.3
+    target_id: A.5.31
+    relationship: intersects
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Checking legal and licensing rights before acquiring AI datasets
+      aligns with tracking statutory and contractual obligations.
+    shared_evidence:
+      - Dataset licensing & legal compliance register
+  - source_id: A.7.3
+    target_id: A.5.32
+    relationship: intersects
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Verifying copyright and IP permissions for acquired training data
+      directly overlaps with IP compliance.
+    shared_evidence:
+      - Third-party dataset IP clearance records
+  - source_id: A.7.3
+    target_id: A.5.34
+    relationship: intersects
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Ensuring lawful basis and consent when sourcing personal data for AI
+      aligns with privacy protection controls.
+    shared_evidence:
+      - Privacy legal-basis and consent verification logs
+  - source_id: A.7.5
+    target_id: A.5.13
+    relationship: related
+    confidence: medium
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Tracking dataset provenance and lineage complements metadata labeling
+      of information assets.
+    shared_evidence:
+      - Data lineage graphs and dataset metadata tags
+  - source_id: A.7.5
+    target_id: A.5.33
+    relationship: related
+    confidence: medium
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Preserving trustworthy dataset provenance records relies on record
+      integrity controls.
+    shared_evidence:
+      - Immutable data provenance logs
+  - source_id: A.7.6
+    target_id: A.8.11
+    relationship: intersects
+    confidence: medium
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Data preparation steps such as de-identification and redaction
+      directly leverage data masking controls.
+    shared_evidence:
+      - PII redaction / anonymization pipeline specs
+  - source_id: A.7.6
+    target_id: A.8.33
+    relationship: intersects
+    confidence: medium
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Preparing sanitized splits for model validation overlaps with
+      protecting non-production test data.
+    shared_evidence:
+      - Dataset splitting & sanitization verification logs
+  - source_id: A.8.3
+    target_id: A.6.8
+    relationship: intersects
+    confidence: medium
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: External adverse-impact reporting extends internal event reporting
+      channels to end users and affected external parties.
+    shared_evidence:
+      - External AI issue reporting form & triage workflow
+  - source_id: A.8.4
+    target_id: A.5.24
+    relationship: intersects
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Planning AI incident communications builds directly on incident
+      response readiness plans.
+    shared_evidence:
+      - Unified cyber + AI incident communication playbook
+  - source_id: A.8.4
+    target_id: A.5.26
+    relationship: intersects
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Executing stakeholder notifications during an AI failure integrates
+      into formal incident handling workflows.
+    shared_evidence:
+      - Incident communication templates and post-incident logs
+  - source_id: A.8.5
+    target_id: A.5.5
+    relationship: intersects
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Fulfilling mandatory AI disclosures to regulators reuses established
+      authority liaison channels.
+    shared_evidence:
+      - Regulatory authority contact directory
+  - source_id: A.8.5
+    target_id: A.5.31
+    relationship: intersects
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Identifying mandatory AI reporting obligations is part of tracking
+      statutory and regulatory duties.
+    shared_evidence:
+      - Regulatory obligation & reporting calendar
+  - source_id: A.9.2
+    target_id: A.5.10
+    relationship: intersects
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Processes for responsible AI use extend acceptable-use rules for
+      organizational IT and information assets.
+    shared_evidence:
+      - Acceptable use policy updated with AI usage clauses
+  - source_id: A.10.2
+    target_id: A.5.20
+    relationship: intersects
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Allocating AI governance duties between providers and deployers
+      belongs in formal supplier contract clauses.
+    shared_evidence:
+      - AI vendor DPA / shared-responsibility contract addendum
+  - source_id: A.10.3
+    target_id: A.5.19
+    relationship: subset
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Vetting third-party AI model and data suppliers is a specialized
+      extension of vendor security risk management.
+    shared_evidence:
+      - Third-party AI vendor risk assessment questionnaire
+  - source_id: A.10.3
+    target_id: A.5.21
+    relationship: intersects
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Managing pre-trained models, APIs, and external datasets extends ICT
+      supply chain risk controls.
+    shared_evidence:
+      - AI supply chain & model provenance review checklist
+  - source_id: A.10.3
+    target_id: A.5.22
+    relationship: intersects
+    confidence: high
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Ongoing monitoring of AI vendors and model updates aligns with
+      supplier performance and change oversight.
+    shared_evidence:
+      - Annual AI supplier review & model-change notifications
+  - source_id: A.10.4
+    target_id: A.5.14
+    relationship: related
+    confidence: low
+    provenance: author_judgement
+    source_citation: Author judgement (Salil Kumar Yadav, salilkyadav)
+    rationale: Structured communication of AI boundaries and data handling with
+      customers partially intersects controlled external information exchange.
+    shared_evidence:
+      - Customer AI transparency & data-handling briefing
